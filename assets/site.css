@@ -568,3 +568,6 @@ blockquote cite::before{content:"";display:inline-block;width:22px;height:1px;ba
 .motto{max-width:100%}
 .motto-cap{margin-top:12px}
 @media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* motto hidden until approved */
+.motto{display:none !important}
