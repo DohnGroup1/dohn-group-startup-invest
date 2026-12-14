@@ -10,7 +10,7 @@
 
   var VB = { x: -70, y: 0, w: 717, h: 900 };   // flag svg viewBox
   var EAGLE = { x: 292, y: 444, w: 146 };       // eagle on the flag (svg units)
-  var W0 = 150, H0 = 138;                       // fx element size (px)
+  var W0 = 170, H0 = 142;                       // fx element size (px)
   var DUR = 10000;
   var fx, body, dark, ink, flag;
 
@@ -56,11 +56,44 @@
     fx.animate(kf, { duration: DUR, easing: 'linear', fill: 'forwards' }).onfinish = function () { fx.style.display = 'none'; };
     dark.animate([{ opacity: 1 }, { opacity: 1, offset: 0.08 }, { opacity: 0, offset: 0.2 }, { opacity: 0 }], { duration: DUR, fill: 'forwards' });
     ink.animate([{ opacity: 0 }, { opacity: 0, offset: 0.08 }, { opacity: 1, offset: 0.2 }, { opacity: 1 }], { duration: DUR, fill: 'forwards' });
-    // calm, elegant wingbeat: a few strong strokes on take-off, then gliding with soft beats
-    body.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(.68) scaleX(1.04)' }, { transform: 'scaleY(1)' }],
-                 { duration: 700, iterations: 4, delay: 1800, easing: 'ease-in-out' });
-    body.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(.86) scaleX(1.02)' }, { transform: 'scaleY(1)' }],
-                 { duration: 1300, iterations: 4, delay: 1800 + 2800, easing: 'ease-in-out' });
+    // natural wingbeat: fast downstroke, slower upstroke, then glides
+    var near = fx.querySelector('.wing-near'), far = fx.querySelector('.wing-far');
+    function flapFrames(cycles) {
+      var k = [], t0 = 0, total = 0, i, c;
+      for (i = 0; i < cycles.length; i++) total += cycles[i].d;
+      for (i = 0; i < cycles.length; i++) {
+        c = cycles[i];
+        if (c.glide) {
+          k.push({ offset: t0 / total, transform: 'scaleY(' + c.g + ')' });
+          k.push({ offset: (t0 + c.d) / total, transform: 'scaleY(' + c.g + ')' });
+        } else {
+          k.push({ offset: t0 / total, transform: 'scaleY(1)', easing: 'cubic-bezier(.5,0,.9,.6)' });
+          k.push({ offset: (t0 + c.d * 0.38) / total, transform: 'scaleY(' + c.down + ')', easing: 'cubic-bezier(.2,.5,.4,1)' });
+          k.push({ offset: (t0 + c.d) / total, transform: 'scaleY(1)' });
+        }
+        t0 += c.d;
+      }
+      return { k: k, total: total };
+    }
+    var plan = [
+      { d: 1700, glide: true, g: 0.9 },
+      { d: 620, down: -0.72 }, { d: 620, down: -0.72 }, { d: 660, down: -0.68 }, { d: 700, down: -0.62 },
+      { d: 900, glide: true, g: 0.28 },
+      { d: 900, down: -0.5 }, { d: 950, down: -0.45 },
+      { d: 3000, glide: true, g: 0.22 }
+    ];
+    var f1 = flapFrames(plan);
+    near.animate(f1.k, { duration: f1.total, fill: 'forwards' });
+    far.animate(f1.k, { duration: f1.total, delay: 60, fill: 'forwards' });
+    // the body rises a little on every downstroke
+    var bob = [], tt = 0, tot = f1.total;
+    plan.forEach(function (c) {
+      bob.push({ offset: tt / tot, transform: 'translateY(0px)' });
+      if (!c.glide) bob.push({ offset: (tt + c.d * 0.45) / tot, transform: 'translateY(-5px)' });
+      tt += c.d;
+    });
+    bob.push({ offset: 1, transform: 'translateY(0px)' });
+    body.animate(bob, { duration: tot, fill: 'forwards', easing: 'ease-in-out' });
   }
 
   window.addEventListener('load', function () {
