@@ -602,3 +602,44 @@ html:lang(ko) .motto-note{word-break:keep-all}
 @font-face{font-family:'BrushM';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/yuji-syuku-latin-400-normal.woff2) format('woff2');unicode-range:U+004D}
 .netmap .cap-m{font-family:'BrushM','Brush',serif;font-size:1.12em}
 .about-body strong{color:var(--ink);font-weight:600}
+
+/* ---------- Crisp spacing & mobile (Dec 2026) ---------- */
+section{padding:112px 0}
+#philosophy{padding:120px 0 112px}
+.section-head{gap:40px}
+.principles{gap:48px}
+.principle p{max-width:26ch}
+.about-body p{max-width:46ch}
+.lede{max-width:44ch}
+.contact-intro{max-width:46ch}
+.founder-bio{max-width:50ch}
+@media (max-width:760px){
+  section{padding:76px 0}
+  #philosophy{padding:84px 0 76px}
+  .hero{padding-top:28px !important}
+  h1{font-size:clamp(2.3rem,10.5vw,3rem);max-width:none}
+  .lede{font-size:1.02rem}
+  .section-title{font-size:1.55rem;margin-bottom:22px}
+  .section-head{gap:18px}
+  .principles{gap:30px}
+  .principle .mark{margin-bottom:12px}
+  .label-head{margin-bottom:18px}
+  .pf{flex-basis:262px}
+  .pf-logo{height:128px}
+  .posts{gap:14px}
+  .post{padding:20px}
+  blockquote{font-size:1.2rem}
+  .motto-note{font-size:.8rem;padding:0 6px}
+  .netmap{width:100%;max-width:330px}
+  .net{padding-top:24px}
+  .founder-card{gap:24px}
+  .founder-photo{width:132px;height:132px}
+  .form{gap:12px}
+  .field input,.field select,.field textarea{font-size:16px}
+  footer{flex-direction:column;align-items:flex-start;gap:14px;padding:32px 20px 40px}
+  header{padding:22px 20px 0}
+  .lang-btn{padding:8px 12px 8px 10px;font-size:.84rem}
+}
+@media (max-width:400px){
+  .lang-menu{right:-6px}
+}
