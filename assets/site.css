@@ -574,5 +574,5 @@ blockquote cite::before{content:"";display:inline-block;width:22px;height:1px;ba
 
 /* Motto in headline typeface, body-text size, grey, with asterisk */
 .motto.typo{margin-top:-22px}
-.motto.typo .motto-script{font-family:'Space Grotesk','Noto Sans KR',sans-serif;font-size:1.02rem;font-weight:400;letter-spacing:.03em;line-height:1.5;color:var(--muted);text-shadow:none;padding:0 18px;-webkit-mask-image:none;mask-image:none}
-.motto.typo .motto-script::before{content:"*";color:var(--accent);margin-right:.35em;font-weight:500}
+.motto.typo .motto-script{font-family:'Space Grotesk','Noto Sans KR',sans-serif;font-size:.86rem;font-weight:400;letter-spacing:.08em;line-height:1.5;color:var(--muted);text-shadow:none;padding:0 18px;-webkit-mask-image:none;mask-image:none}
+.motto.typo .motto-script::before{content:"*";color:var(--muted);opacity:.8;margin-right:.45em;font-weight:400}
