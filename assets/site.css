@@ -914,3 +914,6 @@ header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.
 @media (max-width:860px){.sp-grid{grid-template-columns:1fr}.sp-portrait{max-width:360px}}
 @media (max-width:560px){.quad{grid-template-columns:1fr}}
 #press-kit{padding-bottom:clamp(24px,3vw,40px)} #request{padding-top:clamp(24px,3vw,40px)}
+/* speaking hero: video sits behind the portrait side */
+.sp-hero .sp-grid{position:relative}
+.sp-portrait{box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
