@@ -77,7 +77,7 @@
     data.consent = !!form.consent.checked;
     data.elapsed = Date.now() - started;
     btn.disabled = true;
-    say('Sending…');
+    say(window.DG_T ? DG_T('msg.sending') : 'Sending…');
     fetch('/api/inquiry', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -87,12 +87,12 @@
     }).then(function (res) {
       if (res.ok) {
         form.reset();
-        say('Thank you. Your message has arrived, and I will get back to you personally.', 'ok');
+        say(window.DG_T ? DG_T('msg.ok') : 'Thank you. Your message has arrived, and I will get back to you personally.', 'ok');
       } else {
-        say(res.j.error || 'Something went wrong. Please email alex@dohngroup.com.', 'err');
+        say((window.DG_LANG && window.DG_LANG !== 'en') ? DG_T('msg.err') : (res.j.error || 'Something went wrong. Please email alex@dohngroup.com.'), 'err');
       }
     }).catch(function () {
-      say('Network error. Please email alex@dohngroup.com.', 'err');
+      say(window.DG_T ? DG_T('msg.err') : 'Network error. Please email alex@dohngroup.com.', 'err');
     }).finally(function () { btn.disabled = false; });
   });
 })();

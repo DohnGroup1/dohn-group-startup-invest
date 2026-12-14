@@ -470,7 +470,7 @@ header nav{display:flex;gap:22px}
 .contact-title .serif{font-size:1.08em}
 
 /* Hero standard (photo, cinematic) */
-.standard{overflow:visible;filter:grayscale(.12) sepia(.06) brightness(.9) contrast(1.12) drop-shadow(0 46px 56px rgba(0,0,0,.92)) drop-shadow(0 14px 18px rgba(0,0,0,.7)) drop-shadow(18px 0 30px rgba(0,0,0,.55))}
+.standard{overflow:visible;filter:grayscale(.12) sepia(.06) brightness(.78) contrast(1.14) drop-shadow(0 46px 56px rgba(0,0,0,.95)) drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(24px 0 36px rgba(0,0,0,.6))}
 .standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 12s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:none}50%{transform:none}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
@@ -511,7 +511,7 @@ header nav{display:flex;gap:22px}
 footer{align-items:center}
 footer .seal{display:flex;align-items:center}
 .foot-brand{display:inline-flex;align-items:center;gap:8px}
-.seal .order{width:16px;height:auto;filter:drop-shadow(0 12px 16px rgba(0,0,0,.9)) drop-shadow(0 0 18px rgba(240,237,228,.06))}
+.seal .order{width:24px;height:auto;filter:drop-shadow(0 12px 16px rgba(0,0,0,.9)) drop-shadow(0 0 18px rgba(240,237,228,.06))}
 .order .r,.order .r2,.order .r3{fill:rgba(240,237,228,.06);stroke:rgba(240,237,228,.85);stroke-width:.9;stroke-linejoin:round}
 .order .r2{stroke:rgba(240,237,228,.6)}
 .order .r3{stroke:rgba(240,237,228,.42)}
@@ -528,3 +528,15 @@ footer .seal{display:flex;align-items:center}
 .car-nav{display:flex;gap:8px}
 .car-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(238,238,236,.22);background:transparent;color:var(--ink);font-size:1rem;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
 .car-btn:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+
+/* Language toggle */
+header nav{align-items:center}
+.lang{display:inline-flex;gap:2px;margin-left:6px;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lang button{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 8px;cursor:pointer;transition:color .2s,background .2s}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{color:#14161a;background:var(--accent)}
+html:lang(ko) body{font-family:'Inter','Noto Sans KR',sans-serif}
+html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(ko) blockquote{font-family:'Space Grotesk','Noto Sans KR',sans-serif;word-break:keep-all}
+html:lang(ko) p{word-break:keep-all}
+html:lang(ko) .serif{font-family:inherit;font-style:normal;font-weight:500;color:#a8aeb6}
+html:lang(ko) h1 em,html:lang(ko) .section-title em{font-style:normal}

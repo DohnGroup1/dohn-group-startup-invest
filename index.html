@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#14161a" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -19,9 +19,10 @@
   <header>
     <div class="wordmark">DOHN GROUP<span class="wordmark-sub"> / Startup Investment</span></div>
     <nav aria-label="Main">
-      <a class="hide-sm" href="#portfolio">Portfolio</a>
-      <a class="hide-sm" href="#insights">Insights</a>
-      <a href="#contact">Contact</a>
+      <a class="hide-sm" href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a class="hide-sm" href="#insights" data-i18n="nav.insights">Insights</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="ko">KO</button></span>
     </nav>
   </header>
 
@@ -29,9 +30,9 @@
     <section class="hero" style="border-top:none; padding-top:60px;">
       <div class="hero-grid">
       <div class="hero-text">
-      <p class="eyebrow">Private Holding</p>
-      <h1>Quiet capital. <em>Considered positions.</em></h1>
-      <p class="lede">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Private Holding</p>
+      <h1 data-i18n-html="hero.title">Quiet capital. <em>Considered positions.</em></h1>
+      <p class="lede" data-i18n="hero.lede">
         Dohn Group takes four to five long-term equity positions per year,
         from pre-seed through seed and occasionally early Series A. We back
         great founder teams across Europe and Asia — because entrepreneurship
@@ -41,9 +42,9 @@
       
       </div>
       <div class="hero-art">
-<svg class="standard photo" viewBox="-70 0 697 797" role="img" aria-label="Swallowtail standard with crown and laurel">
+<svg class="standard photo" viewBox="-70 0 717 817" role="img" aria-label="Swallowtail standard with crown and laurel">
   <defs>
-    <filter id="ripple" x="0" y="-8%" width="100%" height="116%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <filter id="ripple" x="0" y="-40" width="680" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
       <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA68AAAAICAYAAAAWackiAAABC0lEQVR42u3XQWrDMBAF0D/2wdsL9YixunGKLEskywbeA6OZP1oEWgZUP1/fLXuSLRnP9mb+1y/qtuon5y2rYV7XfNa3SjL0l/z5ZZjnnKebj3X3JfO8tXud1vWtu3PWacOsJe0Y8uO8e6z7HEPeZ8c9u5yPeb+sH/P+VZ7HIjuSejOv7vfM6lr1k/OWtWHervmsr/Nv2PeX/PllmJ//G395JnX3JfO86l6nur66O2edGmaV1Dbk23l3W/fZhrzPtnt2Ofd5v6z3ef8qz77I7Dl7zp6z5+w5e86es+fsuY/Zc1sAAADgn/N4BQAAwOMVAAAAPF4BAADweAUAAACPVwAAAPB4BQAA4NP9Anw1rtm97E1DAAAAAElFTkSuQmCC" x="0" y="0" width="943" height="797" preserveAspectRatio="none" result="w">
         <animate attributeName="x" from="-314" to="0" dur="6.5s" repeatCount="indefinite"/>
       </feImage>
@@ -60,16 +61,19 @@
       <feBlend in="shadeIn" in2="d" mode="soft-light" result="lit"/>
       <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnMAAAAICAYAAACSynklAAAAdElEQVR42u3WOxKAIAwFwMT7H5KbYGtjIWP4zOw2YAih9GVrrUdEZGY81xm1k9+CEb33X/rezivr1bWqnhkzvnyvmnXiWWXfijs7vrHTfvfZM+6N9l5+rwAA5xLmAACEOQAAhDkAAIQ5AABhDgAAYQ4AgDo3zJlbwkcPn0kAAAAASUVORK5CYII=" x="0" y="0" width="627" height="797" preserveAspectRatio="none" result="side"/>
       <feComposite in="side" in2="lit" operator="in" result="sideIn"/>
-      <feBlend in="sideIn" in2="lit" mode="multiply"/>
+      <feBlend in="sideIn" in2="lit" mode="multiply" result="lit2"/>
+      <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAADICAYAAABvaOoaAAAVf0lEQVR42u1d7W7rOgzrAr/3efP2/rjokHq2REqUk7QtMGxLP7YmDClSivvz79+/x7Ztt5+fn9vPz8/t+fNom/Wztc16zO12cx/fP2b/+/Pn2bb+/n7b7Hf29ng8pr+Pfh59t34e/e5t77/u9zu8fb/N+znzvY2AEQFfFIwo6GYg8wDJgDACxCcA9s97PB6/v49+tr5bP+//1giE3m3bthfw9Nv7bc/fZz8/39dzG/p9fyzaCHQM+NTAizLgDHwZ9ptt3x/wHnj7bSz49uCa/TwC3AiQI0bzwNgD0QPhCIzI9z0Q2ww8R7Ogx4BZ8GXYb/S4Pdgi4EMY0AJclP16cK1kv23b/gdgDzoWfNUsWMmAGSCOmHDGghkQZhiwB1sl+41AZrHf7Xb7y4BZCZ4BjwXkzJxkwKc2If1zetbbg6Pf3puHEQh7cEUYcA+2avbrQeax3/1+/1sDnrEWRA1J1glHgYjUfh4bzmpBhAF7YI5YzzMcq2u/XxPisZ+SBRlQRhkwUv9FgMjIrwe+nikjDLh/TM96lgk5qvZ7MSEqFmTBuIoB0fqPYT9LfnvAjQBWwYDRCIYBoZL9TAasZEHvfiucjjLgESYkmwFGGJCJYFgDwrKfRw7bts1rQCULHhFKrzYhVRmgggFHcsuwXw+8DOtRLpgFYpUEK+MYNRDRToiSAbPxCyvBERZE5BcCIMNqnitWxTHKQNoD3ajWQ1gQrf1QBszEL4gE7x8z2jdsDegB8TeGseTXqwEZ8FWYEbUMIww464Jk5DcaQCslmHHAzHdvW2MAsDKSQY1IJQMivWDLgKgZkDUgR0UvqPzCveAzmJEzGZGZLCsYsAdihgXPZD5cAHrSehYzssKIKILoDANGDcisA8KajyjwvMilr/9exrEyZoQxJ+xrIR2RI6KYlREMakAyfV8PeJHMD2HCFmWiK8vwGRkQkV+F+aiSXzR8NgHIuOEzZYIKEJ6FATMmxJLgVfLL1H9hBlwtw2wemO0Jr2TAiPyqh06j8ovWfy4Ao8x0ZhlGRrOYQDrCgB4IrRH8K8hvVHYlNWCU+Va64X4bE0grckBLhtkRLE+Co/JrdT2qZBcCYLQOjILPA2bFhHS0DhyxH3JBkbdtxIKoBFdd8xGNXcoZMGtIlDJc5YSZXrAnwyNAVU6/eCD09oMy96MAqL6ksqo3bNWCGSccHU6wZJgxITMWjNSAkd5vv4+is34oSbQjwMXeH+kLs044OxNY5YCj1/3OQIgynyfH3rbn+1xmQrJ1YGUcUzEVMwMJCkLPAbMueHXfN1MD7sEpd8GrpJiNY7JzgWgMYwEKAawifonUf6wByQAwPI6lDqwrZwQVYTRiQiLsd0T9x+SgpwUgO6qVyQOZFbRYEGZqQSuCUYTQVfWfJ73VAOxrwufvjRkEPcoxHzmUwBgQK99jJDhS/41AaJ1Y2Z4vC8DZ70trQGUtmAVhxohYBiQbwURleHX2hwBwxnr73xvDelF2rKwFj5gLnDGfBU4EaBnzgdR+Cun1Ihcrfhn93s7Afiv7wtUS7LEYu51Z94Xp/UYBuAdYpvZzAciEv2cAZEUWWOWC0chm1I6zer5M7VdpPjwWfMkBraJRKclKYCoHE9j6jx1E8AyIdb8nxRnzoQAgKr39faYLPgPIVNeKsCwYCaPRSRZUelkDEjUfLADV0vtiQjz7fOYaMTMZk60Bs7WeKoT2GDwDwBHwZszHSC9tQo4E5RFOGDUbrPxW3CoAOAJepudrmhA0SDwrECMsGKkDZ/Wfx47VLbjM1Mssp/RAibKgB8IWBRTbHjsrC2amoqMmhDUlERZUhs5V9d+fTgjDhN7BvYoMV3xq0grARQC4v05F7XyRrscIGy3zkVlXkeIzuOBqMFZEL1XMZ9aAFXUgurzGqtEsFQCz4ERfx+t+IB+SY9V9s3q1ivn22xpbwGfrwEoWzY5lrZDfCIjZNQvZ+m+18RjmgBkZvmodeHYAjpb/XVX/zQA2k1yW+dwacJUMKxkSBeAKCT4qB2TlF4lhrIuNehAi4fO+FGmRHC1S6DPgPrIGZD+m4WjA9v+DIn4ZgZGt+xAHPBxGiKw6dRYWjLjgDOt5nxW3Apwz9kNMh7Ltxkjw8LJMJQtmppcrl2xTMR9Tq40OvopFLfazwIbILmo++poQqftegugekdGrnFBARlY8rTIgqprPWimrSrrR6IVlP4XrRdnvzzACK8FIzRcBo0Kyq2Q3Ioke4FhAjh6v7P1GQciy34sJybAgCy5W3tnpbCb3W5njWTUiCsLR46LsZ4ExIsEs+02D6KgERxwxI9GzgxyR3tURCcKG3n2M8UEimIwEZ2u/30keC3gVjtibLVO54DOAbwREhL2RE409oRUxGXKd72ybGcN4wGPAp8oDPem9EvisrkTUkCAmhDUeavaztrsM6AW4EfCxV9KjRuUK4LPYkDnZ0HqdMYrsOtrW7ywDbtaTlG6YGe+23oQlTczzzirJXg3M5qkVy+syx8s7Hpv1JEUdGLmuNJMDXrWH6x0olPmjS+yyxBBhwNH7gBkQzZpW14FIb/fsIGRNXGT6myUGVnpR2S1nQEUdGJHgq06yWCNVKLtUKVEFA/b3b8gLqRkwcqahDHhl8LEsYqkAK7lK84HU6i8M6L0IU3OonTDyv10ZfF49GJVf1fp+HhCtY4Co2Maw38o4Bm3LvdsNDaMR+VUwoDc9npHfFwlWyXDWgSFn1NUnmKMsiByXK8kvbEKOkGGm9nk3BmQOJLv/I8egSn5/JTjCfsplv1AGVA2QXg2MLANGjolCfpFjZ0owy34KEN6Aq9SY6Zh3rgU99+/FUZljgP5vEglm/4nMxT5o3vRJ7Meyv7r+VtR+ZRKcMSHomcim6Z8iwdn6L7KMm1qC+8dt7Fpz0SXOoosEfRLgop/YyVz3XCXB6AX0/THdWKlUSDByJn6q/EbdMlv/Iceyuv57CaKzmRsLOHbB8E9mQs8Ns6oTIZnIYu7IMdtYWo18tEH0utx36vcqZTgqgZljGP0kARiAUaaJRgLVO/mTwLnagGSVyswBo2cDO/UROSu/t/w+Y1eEiHoEVJa36B+NxDHRGvALNC6CyixDElEsZmZzGESr/tAZdv6n1YXMyZsprzKfo+LWgIqzIZoHVkj9J7TkKuvHqrzSNSFnbTt9b+v3YcYFM//TpihiK3bOWUqAq4LuKtfJbEoAfQFyreywyvyFc8Aj6f8L3s+U/e27K7+3U0vw9/a9nRqAqs88W/0Rp9/bOY7XpvxDXxCdFxij7fttymNHfeI7+yT2H42+MW+HfYH2gO4/+z7b3oXKv2CsfU2WEND/aWNpG6Fw65+1zkzkTX/Bld8vzHHLgB95vS1aM6w8AM+v780+SRnCULFglp23KPiQs8irQ0b3f4GWPwkjapMBMfKc2WO2VWcCs0O+IMxJqRJA6OORvz8C4oYiNVpPRGUheoZ+Ovhm7Mec9FEDguJnz+gbe8CRs05pQj6ZGatOzsgxVMo45IJHaI5SdbYG/GQTsmcL9JggLBhJIVgQhl2wwoSwgOxfQ5ExfQIwMyd7RH5ZgvAM1FblgNGz0Xvzn8x8rCnMEEEWhIwb3j9u8yTXYia2EEbut/6PTwPkSH5n+2q1EZkdC9aIbNYLVUnwDIxfGeYijYgLZtgPOSYeEOkg2it0ERZkz0ZEhj+NBdGDmqkDlRIcrQNpCfbOwsjZyJqQTzEjnvtl93/mGKgkuH9PG0qrVu2RAd/stawD8M4syDIJu/8jx2CZBLMsWFmHKLLJq3c3ogzI7O/qWhCSYJUDRt68kgHfkQVR+bIYUAlCVoa9YzOU4LPJL3rWv5Mce+xnnYCR43AWGd6U8hthQJTukYNydfB5Jx6qSleS4Y2V3yMMCFq0vwMIvffPyjAj0cxxUcnwhr4xJQN6EsKw4NUuwvFOIIbxPTKwXtc7biwDsuz9vLXnHfulFvpt+9+tn/fbns/r77vdbua2227pBwZM+9e8et3HZIIMCBlJrmLAPyaEoXZUhqNnXkaCvTrqSnUfynyegqjMoIoBp+NYKLWviF+sHcw25s8KQjR2UkgwWwopzQjSVt1Yjc9kT+r6j6mDzlrvMe/RY3vEjCDsuJIBm1XvZeu/0feK+m/0vP7vHF0bMiclMxmNAlVBDGjJwzBg6+9ggWcZjtl3i+Jn4JsBqH8sYnaOvngIPaCZGhCNYioiGaSb9cKAPehQ4CHu12JB6+ceeDN2mD1nBuKVQPQGblk2izIWagizhiTCgi3LfjOWs1hoBjgUSAgIR/FM/x4rgIhMf2frwGjdqJRgBngWC7bRgxjgjd4MCjpLeqM5ILvEbP831eu3IAc9AijEhGQMyapasI0Ala39ENB50pt1rwwgPZlXXiyucsFIzbiCBbO1YFvhfD32i0qvApRW3Zld5qJCfiOAZFlwpSNuavZDnG81+2XZMLMq7GoAKgEckeMoGMMS3APvKuxX9TeOBmBlay5SeyL17TCIHoFw9GYYFlRcgaUCSVXsUglAthukZErkf1S44hZxwCgLRqKXFa0zJSCrGbBCYqNmJirJ1rZ2pPyuqP+qmRBdJgMBowpA0Y7I6vacWQOi8nsTXYWvWPyyn2lEwBZ9XoT9lDngiq9sQI4wYYvKb0X9d7WJ5igAq41IpZwrmXBYA6KJeqT+qwKgxWIzRrMeg7TpomvlZHvB78SEwxpQXf+dhQEjo1k9ENHFkiLDuBkQ3u/30t5wpSFp6AtG679qAEbYj31s9vNSrsiCFebIrAE95qswHqMDe7/fb9u2wcBjjIbHghGXzC4WeTUpzs4geq/VjnS+M7B5IIzUdQyDov3gKhfMgHAkvxlJXl0HttnwAcJ8luPNdj7u9/svw42+WFBaLDh67gyIyPK0qjDaO+gVQFN3SzwWbRHm6+/LABCV3OoM0AJwxWqlUfk6GnQKtvxjQiLX+kYXPhwBLuN8EROCsh87Jc0uAI52IjJfPUDVgFVLcWOkd8aKox2/B1oPOgULjkyIygF7QGTW1GadcGUcU8WemVC9RRevyay0NALcs+ZjHDACKIb90HpPAT41CFeZESX7vYxjIbWfxXJq89EzpmVC2FjlSAlWG5Es0I4GaWNqvyfgLOCN7huxnie7vQtma0CLBVEJrnLBK3JAqxY8AnSz99lUgfNop1fUfmgNiITQR7rgShBewSmHGLAieGZqPw94qPv1JBiR4cinDqkXZlLWgkeBVgbArPTuJXcU06D1Hzp04NV+VZ+bvLoOZKV4BRDhYYQo8LLSO+qCMEwYccHR1RIU7bhVdeBKGUffQxsl7du2hVfWZKQ3W/+NwIgG0dZaMVkToohiKurAGftZYHve138vk2CUCT3mQ6TXkl2L8ZDwWdUFYUaxMutov1smiP69KQD7yMWKYBTRizd8MKv9EPAhEo2wX9VAArtMG3vA0TrwCCPSqqOX0e+M64224BBm9JZsU3VCMh/Sc0RvmAViBrgtUvd5ksvIb2X8wobQK2OYM8QxWUesYMwWccAzyc3GLxEJjpgQdQyz0glbYIzKMArcCiPSmLovazyU8ouwGeuAj2BA5XR0FHxK08I+rymC50r59dxvlQM+kgGvJMNZwDa2/jtCfhH3uwcYslTcGRkw64bZmk0hw4zsmy54BsQzyu+KDHAlA1bLMMuEFbHMjGmnnRB05KoqfLZmADPyizJgdQ5Y2Rc+uj/MPL5F3S8DwhnYole+ZeSXiV+yOeAZWnLK9pwnwxHwNtb9Il0PRe6HOF81AyIsyC7PcbQRQZnwqO5IU0699CAcAY7J/VDpzRqQyPBBZqHySiOizAQt9lOxbaseOsiaj9UGJLM+YWUUU5EHovVg1hVboG2K0Jk1HyoDclQEc3QUo5iOOcqM9NtME+LVgJbkeszHGBC0A+KBEJXf6BqFkYGEIxYtYjojKjMy+z9ME6JgP4b52A4I0wPuPzfOk99sEB0FXwUDKlgw2weePa+p2E8VvXigizCg99GtWRbMrJaqZEBm/ZhVkYz3d5qK/UagYyaeVQy4B+b+O/Ih2Yp1alYMp2bkONMfrmBBqAZUsJ8qfomajyNMSHTId1Uck52WngGSYUG3BsyyX8XolSKAVslvdTdEzYCVLBiR/lZd+0WYryKAno3kV/WC1VlglAGrrxnJ1oKtsvZThc8o8DzmY+WXXZbj7C25M9aCLzXgKvbzVr7KTL8wDlhpQo50wiggI/N/1Sz4UgOuYj9v5atZJ6TCAbPyqxrJYj5D7p1YsH9eyxqQlexX4YBnwFudA1Y6YcWAgge+cA2YkeBI7oes+6es/1a04dQgXMWA6utG0MjnTw04Alm25+sxoMV+I9Bl6j8LfJUSvLInnK0DFSwYuYyTcsEW8NCux/5xEfZT13/VEoysKHG2OjAyrMoakZcgeiTBTyCNgFaZ/VXkf+8mwVXrSUfdcMaQTCV4Zd83634z4DuzBFf3havcMGNIWsXMn7r7gQCvl160/stKcKQfzIKPnYyp6g1XZIJtdilmtP6LMmAV+11RgqsnpBXXDSPMR12UNAMhW/9lGBBhP2YCmgHfDHiZi5SOqAOtx1TOCUbZsM0imBnwENPBMOAsjrHYD3G/qghGdVVctQSrZwSjQwqMBN9uN86EoLELy4AWGK0+8Bm6ICsluDKQrjAkFuM+b00RPI8Ax675jAbQI4BFpmDU09BXimIqx7TQTskvAHsTYuV/jPHIrPmsCKCZKZgR8NQxTOajXFeyoIIBPTbc3xoy/ZKNXp6rbiGAtEA3AhwqvSj4KmMYtQRnhxNWDyiM9lVbEb08HxuNX1gJ9gZQV8cw6p6wSn5XMuBsv/5KcER6K0fvLfZT94CtGObsRqQqjsmE0ij4Ugy4Kn6xFiGvzACRK+OiQ6mV4Fsdx2TAJ2XAyvjFA14kA6ychlFNRl89jkH2YVPHL+gnXmYMCNsBQcCnrgHPIMGK1VQzUozcUgzILj6U7f9m2c8CX0UNyMYwR3dElJPS6K1lOx+K2T9PgquHEJQ5oLIGZMB3VG84A77b7XZrPdgQ4EU6H5EOSHYEa0UNqLo6Tj2apV7OF2HAyK3td0Jm6FSx6hUavbDsd0QNuCKMPpMZid5av5NWSW+k92uxXzaErs4Bq8Poyks2PSBmbm22E9XSq5JgK/+rCKFXfID12fJAJhPM3tpsJz4ej5LsTyHBMzAqakBmHrBiIOFMgwkeGBW3Zt2JsqDFhtn8bw+yKPuNgKWcB1ReF1IRRqvywGy9RwNwJsns8rsIIFc64Bn4VKujXt0JV0ouDcCRJCuGD452wErwHdkNWSXDFeCDAcgsOMRIcHQCJsJ+UQe8yoQoakBVWy7SUove/gP6jOTPue/6FwAAAABJRU5ErkJggg==" x="0" y="0" width="647" height="817" preserveAspectRatio="none" result="rad"/>
+      <feComposite in="rad" in2="lit2" operator="in" result="radIn"/>
+      <feBlend in="radIn" in2="lit2" mode="multiply"/>
     </filter>
     <clipPath id="clip-pole"><rect x="0" y="0" width="46" height="797"/></clipPath>
     <linearGradient id="polefadeg" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <mask id="polefade" maskUnits="userSpaceOnUse" x="-70" y="0" width="700" height="797"><rect x="-70" y="0" width="700" height="797" fill="url(#polefadeg)"/></mask>
-    <clipPath id="clip-cloth"><rect x="42" y="0" width="585" height="797"/></clipPath>
+    <clipPath id="clip-cloth"><rect x="42" y="0" width="605" height="817"/></clipPath>
     <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6c37"/><stop offset=".5" stop-color="#f0dca8"/><stop offset="1" stop-color="#8a6c37"/></linearGradient>
     <linearGradient id="silkV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d6131"/><stop offset=".5" stop-color="#f2dfae"/><stop offset="1" stop-color="#7d6131"/></linearGradient>
   </defs>
-  <image href="/assets/standard.webp" width="627" height="797" clip-path="url(#clip-pole)" mask="url(#polefade)"/>
+  <image href="/assets/standard.webp" width="647" height="817" clip-path="url(#clip-pole)" mask="url(#polefade)"/>
   <g class="finial">
     <rect class="fer" x="16" y="92" width="24" height="10" rx="2"/>
     <rect class="fer" x="19" y="86" width="18" height="7" rx="2"/>
@@ -81,7 +85,7 @@
     <circle class="pearl" cx="28" cy="5" r="2.2"/>
   </g>
   <g filter="url(#ripple)"><g class="sway">
-    <image href="/assets/standard.webp" width="627" height="797" clip-path="url(#clip-cloth)"/>
+    <image href="/assets/standard.webp" width="647" height="817" clip-path="url(#clip-cloth)"/>
   </g></g>
   <g class="cord"><g class="cordsway">
     <g class="cord-shadow"><path d="M22,106 C2,146 -14,186 -22,222"/><path d="M26,112 C14,150 -2,196 -2,238"/></g>
@@ -108,22 +112,22 @@
 
     <section id="approach">
       <div class="section-head">
-        <div class="label">Approach</div>
+        <div class="label" data-i18n="approach.label">Approach</div>
         <div class="principles">
           <div class="principle">
             <span class="mark"></span>
-            <h3>Minority stakes</h3>
-            <p>No board control, no majority positions — capital alongside founders, not in front of them.</p>
+            <h3 data-i18n="p1.h">Minority stakes</h3>
+            <p data-i18n="p1.p">No board control, no majority positions — capital alongside founders, not in front of them.</p>
           </div>
           <div class="principle">
             <span class="mark"></span>
-            <h3>Personal capital</h3>
-            <p>Funded solely by the founder's own resources. No external investors, no third-party money.</p>
+            <h3 data-i18n="p2.h">Personal capital</h3>
+            <p data-i18n="p2.p">Funded solely by the founder's own resources. No external investors, no third-party money.</p>
           </div>
           <div class="principle">
             <span class="mark"></span>
-            <h3>Long horizon</h3>
-            <p>Held for years, not quarters — conviction over churn.</p>
+            <h3 data-i18n="p3.h">Long horizon</h3>
+            <p data-i18n="p3.p">Held for years, not quarters — conviction over churn.</p>
           </div>
         </div>
       </div>
@@ -131,23 +135,23 @@
 
     <section id="sectors">
       <div class="section-head">
-        <div class="label">Preferred Sectors</div>
+        <div class="label" data-i18n="sectors.label">Preferred Sectors</div>
         <div class="marquee" role="list">
           <div class="marquee-track">
-            <span role="listitem">AI</span>
-            <span role="listitem">Energy</span>
-            <span role="listitem">Fintech</span>
-            <span role="listitem">Media</span>
-            <span role="listitem">Entertainment</span>
-            <span role="listitem">Food</span>
-            <span role="listitem">Consumer &amp; Wellness</span>
-            <span aria-hidden="true">AI</span>
-            <span aria-hidden="true">Energy</span>
-            <span aria-hidden="true">Fintech</span>
-            <span aria-hidden="true">Media</span>
-            <span aria-hidden="true">Entertainment</span>
-            <span aria-hidden="true">Food</span>
-            <span aria-hidden="true">Consumer &amp; Wellness</span>
+            <span role="listitem" data-i18n="s.ai">AI</span>
+            <span role="listitem" data-i18n="s.energy">Energy</span>
+            <span role="listitem" data-i18n="s.fintech">Fintech</span>
+            <span role="listitem" data-i18n="s.media">Media</span>
+            <span role="listitem" data-i18n="s.ent">Entertainment</span>
+            <span role="listitem" data-i18n="s.food">Food</span>
+            <span role="listitem" data-i18n="s.cw">Consumer &amp; Wellness</span>
+            <span aria-hidden="true" data-i18n="s.ai">AI</span>
+            <span aria-hidden="true" data-i18n="s.energy">Energy</span>
+            <span aria-hidden="true" data-i18n="s.fintech">Fintech</span>
+            <span aria-hidden="true" data-i18n="s.media">Media</span>
+            <span aria-hidden="true" data-i18n="s.ent">Entertainment</span>
+            <span aria-hidden="true" data-i18n="s.food">Food</span>
+            <span aria-hidden="true" data-i18n="s.cw">Consumer &amp; Wellness</span>
           </div>
         </div>
       </div>
@@ -155,14 +159,14 @@
 
     <section id="about">
       <div class="section-head">
-        <div class="label">About</div>
+        <div class="label" data-i18n="about.label">About</div>
         <div class="about-body">
-          <p>
+          <p data-i18n="about.p1">
             Alexandros Dohn is a business angel who invests through Dohn
             Group rather than as an individual — a structure, not a fund,
             with no fees or fundraising mandate.
           </p>
-          <p>
+          <p data-i18n="about.p2">
             Positions are sourced through direct relationships rather than
             public deal flow, with a focus on early-stage companies building
             for cross-border markets.
@@ -173,94 +177,94 @@
 
     <section id="portfolio">
       <div class="label-head">
-        <span class="label">Recent Investments</span>
+        <span class="label" data-i18n="pf.label">Recent Investments</span>
         <span class="car-nav">
           <button class="car-btn" type="button" data-dir="-1" aria-label="Previous investment">←</button>
           <button class="car-btn" type="button" data-dir="1" aria-label="Next investment">→</button>
         </span>
       </div>
-      <h2 class="section-title">Founder teams we back, <em>from Germany to Korea and the US.</em></h2>
+      <h2 class="section-title" data-i18n-html="pf.title">Founder teams we back, <em>from Germany to Korea and the US.</em></h2>
       <div class="carousel" aria-label="Portfolio companies">
         <div class="carousel-track">
           <a class="pf" href="https://enerkite.de/en/" target="_blank" rel="noopener noreferrer">
             <div class="pf-logo"><img src="https://enerkite.de/wp-content/uploads/2022/03/Enerkite-Logo_grey-accent_blue.png" alt="EnerKíte logo" loading="lazy" /><span class="fallback">EnerKíte</span></div>
-            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p>Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent">Energy</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p data-i18n="pf.enerkite">Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent" data-i18n="tag.Energy">Energy</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.gopathwize.com/" target="_blank" rel="noopener noreferrer">
             <div class="pf-logo"><span class="wordmark">Path<em>Wize</em></span></div>
-            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p>Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent">AI</span><span class="tag">Data</span></div></div>
+            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p data-i18n="pf.pathwize">Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent" data-i18n="tag.AI">AI</span><span class="tag" data-i18n="tag.Data">Data</span></div></div>
           </a>
           <a class="pf" href="https://vedanaturals.de/" target="_blank" rel="noopener noreferrer">
             <div class="pf-logo"><img src="https://cdn.shopify.com/s/files/1/0550/8467/9333/files/Brandbook_Veda_Naturals_23.pdf_2.png?v=1770195555" alt="Veda Naturals logo" loading="lazy" /><span class="fallback">Veda Naturals</span></div>
-            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p>Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent">Consumer &amp; Wellness</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p data-i18n="pf.veda">Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent" data-i18n="tag.Consumer &amp; Wellness">Consumer &amp; Wellness</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.usllclight.com/" target="_blank" rel="noopener noreferrer">
             <div class="pf-logo"><img src="https://www.usllclight.com/static/images/logo-sm.webp" alt="US LLC Light logo" loading="lazy" /><span class="fallback">US LLC Light</span></div>
-            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p>Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent">Founder Services</span><span class="tag">USA</span></div></div>
+            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p data-i18n="pf.usllc">Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent" data-i18n="tag.Founder Services">Founder Services</span><span class="tag" data-i18n="tag.USA">USA</span></div></div>
           </a>
           <a class="pf" href="https://www.worldaifilmfestival.kr/" target="_blank" rel="noopener noreferrer">
             <div class="pf-logo dark"><img src="https://static.wixstatic.com/media/915615_05de9496e177402d9455f023f8ed39b1~mv2.png" alt="WAIFF Korea logo" loading="lazy" /><span class="fallback">WAIFF Korea</span></div>
-            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p>The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent">Media &amp; Entertainment</span><span class="tag">Korea</span></div></div>
+            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p data-i18n="pf.waiff">The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent" data-i18n="tag.Media &amp; Entertainment">Media &amp; Entertainment</span><span class="tag" data-i18n="tag.Korea">Korea</span></div></div>
           </a>
           <a class="pf" href="https://enerkite.de/en/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://enerkite.de/wp-content/uploads/2022/03/Enerkite-Logo_grey-accent_blue.png" alt="" loading="lazy" /><span class="fallback">EnerKíte</span></div>
-            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p>Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent">Energy</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p data-i18n="pf.enerkite">Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent" data-i18n="tag.Energy">Energy</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.gopathwize.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><span class="wordmark">Path<em>Wize</em></span></div>
-            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p>Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent">AI</span><span class="tag">Data</span></div></div>
+            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p data-i18n="pf.pathwize">Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent" data-i18n="tag.AI">AI</span><span class="tag" data-i18n="tag.Data">Data</span></div></div>
           </a>
           <a class="pf" href="https://vedanaturals.de/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://cdn.shopify.com/s/files/1/0550/8467/9333/files/Brandbook_Veda_Naturals_23.pdf_2.png?v=1770195555" alt="" loading="lazy" /><span class="fallback">Veda Naturals</span></div>
-            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p>Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent">Consumer &amp; Wellness</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p data-i18n="pf.veda">Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent" data-i18n="tag.Consumer &amp; Wellness">Consumer &amp; Wellness</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.usllclight.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://www.usllclight.com/static/images/logo-sm.webp" alt="" loading="lazy" /><span class="fallback">US LLC Light</span></div>
-            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p>Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent">Founder Services</span><span class="tag">USA</span></div></div>
+            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p data-i18n="pf.usllc">Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent" data-i18n="tag.Founder Services">Founder Services</span><span class="tag" data-i18n="tag.USA">USA</span></div></div>
           </a>
           <a class="pf" href="https://www.worldaifilmfestival.kr/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo dark"><img src="https://static.wixstatic.com/media/915615_05de9496e177402d9455f023f8ed39b1~mv2.png" alt="" loading="lazy" /><span class="fallback">WAIFF Korea</span></div>
-            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p>The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent">Media &amp; Entertainment</span><span class="tag">Korea</span></div></div>
+            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p data-i18n="pf.waiff">The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent" data-i18n="tag.Media &amp; Entertainment">Media &amp; Entertainment</span><span class="tag" data-i18n="tag.Korea">Korea</span></div></div>
           </a>
           <a class="pf" href="https://enerkite.de/en/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://enerkite.de/wp-content/uploads/2022/03/Enerkite-Logo_grey-accent_blue.png" alt="" loading="lazy" /><span class="fallback">EnerKíte</span></div>
-            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p>Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent">Energy</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p data-i18n="pf.enerkite">Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent" data-i18n="tag.Energy">Energy</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.gopathwize.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><span class="wordmark">Path<em>Wize</em></span></div>
-            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p>Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent">AI</span><span class="tag">Data</span></div></div>
+            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p data-i18n="pf.pathwize">Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent" data-i18n="tag.AI">AI</span><span class="tag" data-i18n="tag.Data">Data</span></div></div>
           </a>
           <a class="pf" href="https://vedanaturals.de/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://cdn.shopify.com/s/files/1/0550/8467/9333/files/Brandbook_Veda_Naturals_23.pdf_2.png?v=1770195555" alt="" loading="lazy" /><span class="fallback">Veda Naturals</span></div>
-            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p>Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent">Consumer &amp; Wellness</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p data-i18n="pf.veda">Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent" data-i18n="tag.Consumer &amp; Wellness">Consumer &amp; Wellness</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.usllclight.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://www.usllclight.com/static/images/logo-sm.webp" alt="" loading="lazy" /><span class="fallback">US LLC Light</span></div>
-            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p>Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent">Founder Services</span><span class="tag">USA</span></div></div>
+            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p data-i18n="pf.usllc">Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent" data-i18n="tag.Founder Services">Founder Services</span><span class="tag" data-i18n="tag.USA">USA</span></div></div>
           </a>
           <a class="pf" href="https://www.worldaifilmfestival.kr/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo dark"><img src="https://static.wixstatic.com/media/915615_05de9496e177402d9455f023f8ed39b1~mv2.png" alt="" loading="lazy" /><span class="fallback">WAIFF Korea</span></div>
-            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p>The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent">Media &amp; Entertainment</span><span class="tag">Korea</span></div></div>
+            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p data-i18n="pf.waiff">The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent" data-i18n="tag.Media &amp; Entertainment">Media &amp; Entertainment</span><span class="tag" data-i18n="tag.Korea">Korea</span></div></div>
           </a>
           <a class="pf" href="https://enerkite.de/en/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://enerkite.de/wp-content/uploads/2022/03/Enerkite-Logo_grey-accent_blue.png" alt="" loading="lazy" /><span class="fallback">EnerKíte</span></div>
-            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p>Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent">Energy</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>EnerKíte <span>↗</span></h3><p data-i18n="pf.enerkite">Airborne wind energy: autonomous kites that harvest stronger high-altitude winds for low-cost clean power.</p><div class="tags"><span class="tag accent" data-i18n="tag.Energy">Energy</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.gopathwize.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><span class="wordmark">Path<em>Wize</em></span></div>
-            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p>Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent">AI</span><span class="tag">Data</span></div></div>
+            <div class="pf-body"><h3>PathWize <span>↗</span></h3><p data-i18n="pf.pathwize">Vetted domain experts for AI training and evaluation, from RLHF and model evals to red-teaming.</p><div class="tags"><span class="tag accent" data-i18n="tag.AI">AI</span><span class="tag" data-i18n="tag.Data">Data</span></div></div>
           </a>
           <a class="pf" href="https://vedanaturals.de/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://cdn.shopify.com/s/files/1/0550/8467/9333/files/Brandbook_Veda_Naturals_23.pdf_2.png?v=1770195555" alt="" loading="lazy" /><span class="fallback">Veda Naturals</span></div>
-            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p>Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent">Consumer &amp; Wellness</span><span class="tag">Germany</span></div></div>
+            <div class="pf-body"><h3>Veda Naturals <span>↗</span></h3><p data-i18n="pf.veda">Organic, Ayurveda-inspired supplements and self-care, made and lab-tested in Germany.</p><div class="tags"><span class="tag accent" data-i18n="tag.Consumer &amp; Wellness">Consumer &amp; Wellness</span><span class="tag" data-i18n="tag.Germany">Germany</span></div></div>
           </a>
           <a class="pf" href="https://www.usllclight.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo"><img src="https://www.usllclight.com/static/images/logo-sm.webp" alt="" loading="lazy" /><span class="fallback">US LLC Light</span></div>
-            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p>Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent">Founder Services</span><span class="tag">USA</span></div></div>
+            <div class="pf-body"><h3>US LLC Light <span>↗</span></h3><p data-i18n="pf.usllc">Guided US LLC formation for non-US founders: Wyoming or Florida, registered agent, EIN and first-year compliance.</p><div class="tags"><span class="tag accent" data-i18n="tag.Founder Services">Founder Services</span><span class="tag" data-i18n="tag.USA">USA</span></div></div>
           </a>
           <a class="pf" href="https://www.worldaifilmfestival.kr/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
             <div class="pf-logo dark"><img src="https://static.wixstatic.com/media/915615_05de9496e177402d9455f023f8ed39b1~mv2.png" alt="" loading="lazy" /><span class="fallback">WAIFF Korea</span></div>
-            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p>The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent">Media &amp; Entertainment</span><span class="tag">Korea</span></div></div>
+            <div class="pf-body"><h3>WAIFF Korea <span>↗</span></h3><p data-i18n="pf.waiff">The Seoul edition of the World AI Film Festival, connecting AI filmmaking in Korea with the global festival circuit.</p><div class="tags"><span class="tag accent" data-i18n="tag.Media &amp; Entertainment">Media &amp; Entertainment</span><span class="tag" data-i18n="tag.Korea">Korea</span></div></div>
           </a>
         </div>
       </div>
@@ -268,77 +272,77 @@
 
     <section id="insights">
       <div class="label-head">
-        <span class="label">Insights</span>
-        <a href="/blog/">All articles →</a>
+        <span class="label" data-i18n="insights.label">Insights</span>
+        <a href="/blog/" data-i18n="insights.all">All articles →</a>
       </div>
-      <h2 class="section-title">Notes from the <em>early stage.</em></h2>
+      <h2 class="section-title" data-i18n-html="insights.title">Notes from the <em>early stage.</em></h2>
       <div class="posts">
         <a class="post reveal" href="/blog/relationship-before-term-sheet.html">
-          <div class="meta"><span class="cat">Relationships</span><span>Dec 2026</span></div>
-          <h3>Trust, relationships and network come before the term sheet</h3>
-          <p>Why trust, long-term relationships and the right network matter more than valuation.</p>
-          <span class="more">Read</span>
+          <div class="meta"><span class="cat" data-i18n="post1.cat">Relationships</span><span data-i18n="date">Dec 2026</span></div>
+          <h3 data-i18n="post1.t">Trust, relationships and network come before the term sheet</h3>
+          <p data-i18n="post1.p">Why trust, long-term relationships and the right network matter more than valuation.</p>
+          <span class="more" data-i18n="read">Read</span>
         </a>
         <a class="post reveal" href="/blog/what-i-look-for.html">
-          <div class="meta"><span class="cat">Founders</span><span>Dec 2026</span></div>
-          <h3>What I look for in a pre-seed team</h3>
-          <p>Before traction exists, the team is the thesis. A few signals that matter to me.</p>
-          <span class="more">Read</span>
+          <div class="meta"><span class="cat" data-i18n="post2.cat">Founders</span><span data-i18n="date">Dec 2026</span></div>
+          <h3 data-i18n="post2.t">What I look for in a pre-seed team</h3>
+          <p data-i18n="post2.p">Before traction exists, the team is the thesis. A few signals that matter to me.</p>
+          <span class="more" data-i18n="read">Read</span>
         </a>
         <a class="post reveal" href="/blog/europe-asia-corridor.html">
-          <div class="meta"><span class="cat">Markets</span><span>Dec 2026</span></div>
-          <h3>Building between Europe and Asia</h3>
-          <p>Why cross-border companies get my attention, from Berlin to Seoul.</p>
-          <span class="more">Read</span>
+          <div class="meta"><span class="cat" data-i18n="post3.cat">Markets</span><span data-i18n="date">Dec 2026</span></div>
+          <h3 data-i18n="post3.t">Building between Europe and Asia</h3>
+          <p data-i18n="post3.p">Why cross-border companies get my attention, from Berlin to Seoul.</p>
+          <span class="more" data-i18n="read">Read</span>
         </a>
       </div>
     </section>
 
     <section id="contact">
       <div class="contact-grid">
-        <div class="label" style="font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Contact</div>
+        <div class="label" style="font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)" data-i18n="contact.label">Contact</div>
         <div>
-          <h2 class="contact-title">Building something <span class="serif">worth backing?</span></h2>
-          <p class="contact-intro">Send a short note about your company, your team and what you're raising. I read every message and reply personally.</p>
+          <h2 class="contact-title" data-i18n-html="contact.title">Building something <span class="serif">worth backing?</span></h2>
+          <p class="contact-intro" data-i18n="contact.intro">Send a short note about your company, your team and what you're raising. I read every message and reply personally.</p>
           <form class="form" id="inquiry" novalidate>
-            <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" required maxlength="120" autocomplete="name" /></div>
-            <div class="field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
-            <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" maxlength="160" autocomplete="organization" /></div>
-            <div class="field"><label for="f-website">Deck link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" /></div>
-            <div class="field"><label for="f-type">Topic *</label>
+            <div class="field"><label for="f-name" data-i18n="f.name">Name *</label><input id="f-name" name="name" required maxlength="120" autocomplete="name" /></div>
+            <div class="field"><label for="f-email" data-i18n="f.email">Email *</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
+            <div class="field"><label for="f-company" data-i18n="f.company">Company</label><input id="f-company" name="company" maxlength="160" autocomplete="organization" /></div>
+            <div class="field"><label for="f-website" data-i18n="f.deck">Deck link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" data-i18n-ph="f.deckph" /></div>
+            <div class="field"><label for="f-type" data-i18n="f.topic">Topic *</label>
               <select id="f-type" name="type" required>
-                <option value="pitch">Pitch / investment</option>
-                <option value="partnership">Partnership</option>
-                <option value="press">Press &amp; speaking</option>
-                <option value="other">Other</option>
+                <option value="pitch" data-i18n="f.o1">Pitch / investment</option>
+                <option value="partnership" data-i18n="f.o2">Partnership</option>
+                <option value="press" data-i18n="f.o3">Press &amp; speaking</option>
+                <option value="other" data-i18n="f.o4">Other</option>
               </select>
             </div>
-            <div class="field"><label for="f-stage">Stage</label>
+            <div class="field"><label for="f-stage" data-i18n="f.stage">Stage</label>
               <select id="f-stage" name="stage">
-                <option value="">Select</option>
+                <option value="" data-i18n="f.select">Select</option>
                 <option>Pre-seed</option>
                 <option>Seed</option>
                 <option>Series A</option>
                 <option>Later / other</option>
               </select>
             </div>
-            <p class="field full form-hint">Please share your deck as a link (DocSend, Google Drive, Dropbox, WeTransfer or Pitch). No file uploads, so nothing lands here unchecked.</p>
-            <div class="field full"><label for="f-message">Message *</label><textarea id="f-message" name="message" required minlength="20" maxlength="4000"></textarea></div>
+            <p class="field full form-hint" data-i18n="f.hint">Please share your deck as a link (DocSend, Google Drive, Dropbox, WeTransfer or Pitch). No file uploads, so nothing lands here unchecked.</p>
+            <div class="field full"><label for="f-message" data-i18n="f.message">Message *</label><textarea id="f-message" name="message" required minlength="20" maxlength="4000"></textarea></div>
             <div class="hp" aria-hidden="true"><label for="f-fax">Leave empty</label><input id="f-fax" name="fax" tabindex="-1" autocomplete="off" /></div>
-            <label class="consent"><input type="checkbox" name="consent" required /> <span>I agree that Dohn Group may store my details to answer this inquiry. They are not shared with third parties.</span></label>
+            <label class="consent"><input type="checkbox" name="consent" required /> <span data-i18n="f.consent">I agree that Dohn Group may store my details to answer this inquiry. They are not shared with third parties.</span></label>
             <div class="form-foot">
-              <button class="submit-btn" type="submit">Send inquiry →</button>
+              <button class="submit-btn" type="submit" data-i18n="f.send">Send inquiry →</button>
               <span class="form-status" role="status" aria-live="polite"></span>
             </div>
           </form>
-          <p class="mail-line">Or email <a href="mailto:alex@dohngroup.com">alex@dohngroup.com</a></p>
+          <p class="mail-line"><span data-i18n="f.or">Or email</span> <a href="mailto:alex@dohngroup.com">alex@dohngroup.com</a></p>
         </div>
       </div>
     </section>
 
     <section id="philosophy">
       <blockquote>
-        “Great companies are built by founders — the right partner, at the right moment, just helps them go further, faster.”
+        <span data-i18n="quote">“Great companies are built by founders — the right partner, at the right moment, just helps them go further, faster.”</span>
         <cite>— Alexandros Dohn</cite>
       </blockquote>
     </section>
@@ -348,8 +352,8 @@
         <img class="founder-photo" src="/assets/alexandros-dohn.jpg" alt="Portrait of Alexandros Dohn" />
         <div class="founder-info">
           <h3>Alexandros Dohn</h3>
-          <p class="founder-role">Founder, Dohn Group — Business Angel</p>
-          <p class="founder-bio">
+          <p class="founder-role" data-i18n="founder.role">Founder, Dohn Group — Business Angel</p>
+          <p class="founder-bio" data-i18n="founder.bio">
             Alexandros builds and backs companies at the early stage — as a
             business angel through Dohn Group, and as the founder of a
             startup-investor matchmaking platform. He works closely with
@@ -378,9 +382,10 @@
   </g>
 </svg></span><span>© 2026 Dohn Group</span></span>
     
-    <span>Private holding entity. Not an offer to invest.</span>
+    <span data-i18n="footer.note">Private holding entity. Not an offer to invest.</span>
   </footer>
 
+  <script src="/assets/i18n.js" defer></script>
   <script src="/assets/site.js" defer></script>
 </body>
 </html>
