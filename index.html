@@ -51,13 +51,20 @@
 <svg class="standard" viewBox="0 -6 440 440" role="img" aria-label="Ceremonial standard with crown, laurel and eagle">
   <defs>
     <linearGradient id="fold" x1="52" y1="0" x2="418" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#e9e3d3" stop-opacity=".26"/><stop offset=".2" stop-color="#e9e3d3" stop-opacity=".13"/>
-      <stop offset=".42" stop-color="#e9e3d3" stop-opacity=".24"/><stop offset=".63" stop-color="#e9e3d3" stop-opacity=".12"/>
-      <stop offset=".84" stop-color="#e9e3d3" stop-opacity=".22"/><stop offset="1" stop-color="#e9e3d3" stop-opacity=".14"/>
+      <stop offset="0" stop-color="#e9e3d3" stop-opacity=".15"/><stop offset=".2" stop-color="#e9e3d3" stop-opacity=".07"/>
+      <stop offset=".42" stop-color="#e9e3d3" stop-opacity=".08"/><stop offset=".63" stop-color="#e9e3d3" stop-opacity=".06"/>
+      <stop offset=".84" stop-color="#e9e3d3" stop-opacity=".13"/><stop offset="1" stop-color="#e9e3d3" stop-opacity=".08"/>
     </linearGradient>
     <linearGradient id="poleg" x1="0" x2="1"><stop offset="0" stop-color="#8f7c52"/><stop offset=".45" stop-color="#e6d3a0"/><stop offset="1" stop-color="#7a6844"/></linearGradient>
     <filter id="fabric"><feTurbulence type="fractalNoise" baseFrequency="1.6 .08" numOctaves="2" seed="2" result="t"/><feColorMatrix in="t" type="saturate" values="0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="m"/><feBlend in="SourceGraphic" in2="m" mode="soft-light"/></filter>
+    <filter id="ripple" x="-10%" y="-15%" width="125%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.018" numOctaves="1" seed="5" result="w">
+        <animate attributeName="baseFrequency" dur="9s" values="0.006 0.018;0.0075 0.022;0.0055 0.016;0.006 0.018" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
   </defs>
+  <g class="wave" filter="url(#ripple)"><g class="sway">
   <g class="flagcloth">
     <path d="M52,74 C140,58 250,92 414,70 L350,212 L418,356 C276,336 156,368 52,352 Z" fill="url(#fold)" filter="url(#fabric)"/>
     <path class="edge" d="M52,74 C140,58 250,92 414,70 L350,212 L418,356 C276,336 156,368 52,352 Z"/>
@@ -91,6 +98,7 @@
   <circle class="pearl" cx="-24" cy="26" r="1.6"/><circle class="pearl" cx="-12" cy="26" r="1.6"/><circle class="pearl" cx="0" cy="26" r="1.6"/><circle class="pearl" cx="12" cy="26" r="1.6"/><circle class="pearl" cx="24" cy="26" r="1.6"/>
 </g><g transform="translate(104,278) scale(.36)"><path class="em" d="M-34,22 C-36,6 -30,-8 -22,-14 C-14,-4 -6,-2 0,-24 C6,-2 14,-4 22,-14 C30,-8 36,6 34,22 Z"/><path class="em" d="M-36,22 H36 V30 H-36 Z"/></g><path class="lf" d="M86.7,301.9 Q90.5,299.1 89.4,294.4 Q85.6,297.3 86.7,301.9 Z"/><path class="lf" d="M121.3,306.1 Q117.5,308.9 118.6,313.6 Q122.4,310.7 121.3,306.1 Z"/><path class="lf" d="M88.4,296.1 Q93.0,294.7 93.5,290.0 Q89.0,291.4 88.4,296.1 Z"/><path class="lf" d="M119.6,311.9 Q115.0,313.3 114.5,318.0 Q119.0,316.6 119.6,311.9 Z"/><path class="lf" d="M92.0,291.3 Q96.8,291.5 99.0,287.3 Q94.2,287.0 92.0,291.3 Z"/><path class="lf" d="M116.0,316.7 Q111.2,316.5 109.0,320.7 Q113.8,321.0 116.0,316.7 Z"/><path class="lf" d="M97.1,288.0 Q101.5,289.8 105.0,286.6 Q100.6,284.7 97.1,288.0 Z"/><path class="lf" d="M110.9,320.0 Q106.5,318.2 103.0,321.4 Q107.4,323.3 110.9,320.0 Z"/><path class="lf" d="M103.0,286.6 Q106.5,289.8 110.9,288.0 Q107.4,284.7 103.0,286.6 Z"/><path class="lf" d="M105.0,321.4 Q101.5,318.2 97.1,320.0 Q100.6,323.3 105.0,321.4 Z"/><path class="lf" d="M109.0,287.3 Q111.2,291.5 116.0,291.3 Q113.8,287.0 109.0,287.3 Z"/><path class="lf" d="M99.0,320.7 Q96.8,316.5 92.0,316.7 Q94.2,321.0 99.0,320.7 Z"/><path class="lf" d="M114.5,290.0 Q115.0,294.7 119.6,296.1 Q119.0,291.4 114.5,290.0 Z"/><path class="lf" d="M93.5,318.0 Q93.0,313.3 88.4,311.9 Q89.0,316.6 93.5,318.0 Z"/><path class="st" d="M96,308 C96,298 104,298 104,304 C104,310 112,310 112,300 M100,312 C104,316 108,312 110,316"/><g transform="translate(346,278) scale(.36)"><path class="em" d="M-34,22 C-36,6 -30,-8 -22,-14 C-14,-4 -6,-2 0,-24 C6,-2 14,-4 22,-14 C30,-8 36,6 34,22 Z"/><path class="em" d="M-36,22 H36 V30 H-36 Z"/></g><path class="lf" d="M328.7,301.9 Q332.5,299.1 331.4,294.4 Q327.6,297.3 328.7,301.9 Z"/><path class="lf" d="M363.3,306.1 Q359.5,308.9 360.6,313.6 Q364.4,310.7 363.3,306.1 Z"/><path class="lf" d="M330.4,296.1 Q335.0,294.7 335.5,290.0 Q331.0,291.4 330.4,296.1 Z"/><path class="lf" d="M361.6,311.9 Q357.0,313.3 356.5,318.0 Q361.0,316.6 361.6,311.9 Z"/><path class="lf" d="M334.0,291.3 Q338.8,291.5 341.0,287.3 Q336.2,287.0 334.0,291.3 Z"/><path class="lf" d="M358.0,316.7 Q353.2,316.5 351.0,320.7 Q355.8,321.0 358.0,316.7 Z"/><path class="lf" d="M339.1,288.0 Q343.5,289.8 347.0,286.6 Q342.6,284.7 339.1,288.0 Z"/><path class="lf" d="M352.9,320.0 Q348.5,318.2 345.0,321.4 Q349.4,323.3 352.9,320.0 Z"/><path class="lf" d="M345.0,286.6 Q348.5,289.8 352.9,288.0 Q349.4,284.7 345.0,286.6 Z"/><path class="lf" d="M347.0,321.4 Q343.5,318.2 339.1,320.0 Q342.6,323.3 347.0,321.4 Z"/><path class="lf" d="M351.0,287.3 Q353.2,291.5 358.0,291.3 Q355.8,287.0 351.0,287.3 Z"/><path class="lf" d="M341.0,320.7 Q338.8,316.5 334.0,316.7 Q336.2,321.0 341.0,320.7 Z"/><path class="lf" d="M356.5,290.0 Q357.0,294.7 361.6,296.1 Q361.0,291.4 356.5,290.0 Z"/><path class="lf" d="M335.5,318.0 Q335.0,313.3 330.4,311.9 Q331.0,316.6 335.5,318.0 Z"/><path class="st" d="M338,308 C338,298 346,298 346,304 C346,310 354,310 354,300 M342,312 C346,316 350,312 352,316"/>
   </g>
+  </g></g>
   <rect class="pole" x="40" y="58" width="9" height="370" rx="2"/>
 <rect class="poleband" x="38" y="66" width="13" height="5" rx="1"/><rect class="poleband" x="38" y="352" width="13" height="5" rx="1"/>
 <path class="fin" d="M44.5,58 C30,42 30,22 44.5,2 C59,22 59,42 44.5,58 Z"/>

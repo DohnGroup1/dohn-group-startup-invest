@@ -1,4 +1,9 @@
 (function () {
+  // Respect reduced motion for the waving flag
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.standard').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
   // Reveal on scroll
   var els = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
