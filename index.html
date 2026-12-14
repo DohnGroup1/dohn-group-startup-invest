@@ -320,6 +320,7 @@
           <details><summary data-i18n="q3">Do you take board seats or control?</summary><p data-i18n="a3">No. We hold minority stakes and support the founders without taking control.</p></details>
           <details><summary data-i18n="q4">Where does the capital come from?</summary><p data-i18n="a4">Only our own. Dohn Group is a private holding, not a fund: no fees, no outside investors.</p></details>
           <details><summary data-i18n="q5">How do I pitch?</summary><p data-i18n="a5">Use the contact form and share your deck as a link. Every message gets a personal reply.</p></details>
+          <details><summary data-i18n="q7">Can I request a talk, interview or article?</summary><p data-i18n="a7">Yes. Alexandros speaks on early-stage investing and building between Europe and Asia. Please choose the matching topic in the contact form.</p></details>
           <details><summary data-i18n="q6">Can partners and investors reach out too?</summary><p data-i18n="a6">Yes. Please select “Partnership” in the contact form.</p></details>
         </div>
       </div>
@@ -330,21 +331,23 @@
         <div class="label" style="font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)" data-i18n="contact.label">Contact</div>
         <div>
           <h2 class="contact-title" data-i18n-html="contact.title">Building something <span class="serif">worth backing?</span></h2>
-          <p class="contact-intro" data-i18n="contact.intro">Tell us about your company, team and round. Every message gets a personal reply.</p>
+          <p class="contact-intro" data-i18n="contact.intro">Pitches, partnerships, speaking, press or article requests: tell us what you have in mind. Every message receives a personal reply.</p>
           <form class="form" id="inquiry" novalidate>
             <div class="field"><label for="f-name" data-i18n="f.name">Name *</label><input id="f-name" name="name" required maxlength="120" autocomplete="name" /></div>
             <div class="field"><label for="f-email" data-i18n="f.email">Email *</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
             <div class="field"><label for="f-company" data-i18n="f.company">Company</label><input id="f-company" name="company" maxlength="160" autocomplete="organization" /></div>
-            <div class="field"><label for="f-website" data-i18n="f.deck">Deck link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" data-i18n-ph="f.deckph" /></div>
+            <div class="field"><label for="f-website" data-i18n="f.deck">Deck or link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" data-i18n-ph="f.deckph" /></div>
             <div class="field"><label for="f-type" data-i18n="f.topic">Topic *</label>
               <select id="f-type" name="type" required>
                 <option value="pitch" data-i18n="f.o1">Pitch / investment</option>
                 <option value="partnership" data-i18n="f.o2">Partnership</option>
-                <option value="press" data-i18n="f.o3">Press &amp; speaking</option>
+                <option value="speaking" data-i18n="f.o5">Speaking &amp; events</option>
+                <option value="press" data-i18n="f.o3">Press &amp; interviews</option>
+                <option value="article" data-i18n="f.o6">Articles &amp; contributions</option>
                 <option value="other" data-i18n="f.o4">Other</option>
               </select>
             </div>
-            <div class="field"><label for="f-stage" data-i18n="f.stage">Stage</label>
+            <div class="field"><label for="f-stage" data-i18n="f.stage">Stage (for pitches)</label>
               <select id="f-stage" name="stage">
                 <option value="" data-i18n="f.select">Select</option>
                 <option>Pre-seed</option>
@@ -353,7 +356,7 @@
                 <option>Later / other</option>
               </select>
             </div>
-            <p class="field full form-hint" data-i18n="f.hint">Share your deck as a link (DocSend, Drive, Dropbox). No file uploads.</p>
+            <p class="field full form-hint" data-i18n="f.hint">For pitches, please share your deck as a link (DocSend, Drive, Dropbox). No file uploads.</p>
             <div class="field full"><label for="f-message" data-i18n="f.message">Message *</label><textarea id="f-message" name="message" required minlength="20" maxlength="4000"></textarea></div>
             <div class="hp" aria-hidden="true"><label for="f-fax">Leave empty</label><input id="f-fax" name="fax" tabindex="-1" autocomplete="off" /></div>
             <label class="consent"><input type="checkbox" name="consent" required /> <span data-i18n="f.consent">I agree that Dohn Group may store my details to answer this inquiry. They are not shared with third parties.</span></label>

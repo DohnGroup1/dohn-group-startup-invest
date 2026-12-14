@@ -10,7 +10,7 @@ create table if not exists public.inquiries (
   email       text not null check (char_length(email) <= 200),
   company     text check (char_length(company) <= 160),
   website     text check (char_length(website) <= 300),
-  type        text not null check (type in ('pitch','partnership','press','other')),
+  type        text not null check (type in ('pitch','partnership','speaking','press','article','other')),
   stage       text check (stage in ('Pre-seed','Seed','Series A','Later / other')),
   message     text not null check (char_length(message) between 20 and 4000),
   consent     boolean not null check (consent),

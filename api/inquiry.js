@@ -10,7 +10,7 @@
 const crypto = require('crypto');
 
 const ALLOWED_HOSTS = ['dohngroup.com', 'www.dohngroup.com'];
-const TYPES = ['pitch', 'partnership', 'press', 'other'];
+const TYPES = ['pitch', 'partnership', 'speaking', 'press', 'article', 'other'];
 const STAGES = ['', 'Pre-seed', 'Seed', 'Series A', 'Later / other'];
 const MAX_PER_HOUR = 3;
 
