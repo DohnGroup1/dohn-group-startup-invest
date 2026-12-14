@@ -472,10 +472,25 @@ header nav{display:flex;gap:22px}
 .eagle .ink{fill:#ece6d8}
 .eagle .enso{fill:rgba(236,230,216,.085)}
 .eagle .eye{fill:#14161a}
+.eagle .flag .hem{fill:none;stroke:rgba(236,230,216,.32);stroke-width:1.1;stroke-linejoin:round}
+.eagle .flag .stitch{fill:none;stroke:rgba(236,230,216,.22);stroke-width:.8;stroke-dasharray:3 3}
+.eagle .flag .pole{stroke:rgba(236,230,216,.35);stroke-width:3;stroke-linecap:round}
+.eagle .flag .finial{fill:rgba(236,230,216,.45)}
+.eagle .flag .cord{fill:none;stroke:rgba(236,230,216,.3);stroke-width:1}
 .eagle .seal rect{fill:#b5402c}
-.eagle .seal text{fill:#14161a;font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif;font-size:22px;font-weight:600}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.eagle .seal text{fill:#14161a;font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif;font-size:22px;font-weight:600}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
 .hero-art{display:flex;justify-content:center}
-.hero-art .eagle{width:100%;max-width:470px;height:auto;opacity:0;transform:translateY(10px) scale(.98);animation:eagle-in 1.6s .2s ease forwards}
+.hero-art .eagle{width:100%;max-width:500px;height:auto;opacity:0;transform:translateY(10px) scale(.98);animation:eagle-in 1.6s .2s ease forwards}
 @keyframes eagle-in{to{opacity:1;transform:none}}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;justify-content:flex-start}.hero-art .eagle{max-width:260px}}
 @media (prefers-reduced-motion:reduce){.hero-art .eagle{animation:none;opacity:1;transform:none}}
+
+/* Heraldic crowned eagle (gold engraving) */
+.eagle .engr path,.eagle .engr circle{stroke:#c9b27c;stroke-width:1.05;stroke-linecap:round;stroke-linejoin:round}
+.eagle .engr .ft{fill:#14161a}
+.eagle .engr .o,.eagle .engr .q,.eagle .engr .sc,.eagle .engr .sc2{fill:none}
+.eagle .engr .q{stroke:rgba(201,178,124,.45);stroke-width:.8}
+.eagle .engr .sc,.eagle .engr .sc2{stroke:rgba(201,178,124,.7);stroke-width:.85}
+.eagle .engr .rod{stroke-width:1.2}
+.eagle .engr .g,.eagle .engr .eye{fill:#c9b27c;stroke:none}.hero-art .eagle{max-width:520px}
