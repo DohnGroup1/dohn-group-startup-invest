@@ -50,11 +50,16 @@
       <div class="hero-art">
 <svg class="standard photo" viewBox="-70 0 697 797" role="img" aria-label="Swallowtail standard with crown and laurel">
   <defs>
-    <filter id="ripple" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="1" seed="5" result="w">
-        <animate attributeName="baseFrequency" dur="8s" values="0.004 0.012;0.0052 0.016;0.0034 0.010;0.004 0.012" repeatCount="indefinite"/>
-      </feTurbulence>
-      <feDisplacementMap in="SourceGraphic" in2="w" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ripple" x="0" y="-8%" width="100%" height="116%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA68AAAAICAYAAAAWackiAAAAuklEQVR42u3XQQqDQAwF0Iw9eL24TrcyTNIBu6jwHoQkmy6qfkjb33uPV0RsEbd7Nc/2lWrJXvWW7GNFsl/7OK/ok/nae7KPdSZ71c9kX6mj2GfznX786LeqebavVPZfVj17Zv3LM5+9I+O8Yva+Vu94Vtk3VPXsW12pKiNm850u5+ScnJNzck7OyTk5J+cenXNbAAAAwJ9zvAIAAOB4BQAAAMcrAAAAjlcAAABwvAIAAIDjFQAAgKf7ABrRmp3mWVptAAAAAElFTkSuQmCC" x="0" y="0" width="943" height="797" preserveAspectRatio="none" result="w">
+        <animate attributeName="x" from="0" to="-314" dur="10s" repeatCount="indefinite"/>
+      </feImage>
+      <feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnMAAAAICAYAAACSynklAAAAd0lEQVR42u3WSwqAMAwFwMT731nXgqBgg4nMbKzNp9uXEbHHMJkZmXk63/1fnVfcPam96a3cseLbbXf1zOretz2V891rE/qrdnR8q8Pd1Pe+3FMx85edk+pbAAAwljAHACDMAQAgzAEAIMwBAAhzAAAIcwAA1DkAvuEECRXWqFkAAAAASUVORK5CYII=" x="0" y="0" width="627" height="797" preserveAspectRatio="none" result="r"/>
+      <feComposite in="w" in2="r" operator="arithmetic" k1="1" k2="0" k3="-0.5" k4="0.5" result="map"/>
+      <feDisplacementMap in="SourceGraphic" in2="map" scale="18" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feColorMatrix in="map" type="matrix" values="0 .42 0 0 .29  0 .42 0 0 .29  0 .42 0 0 .29  0 0 0 0 1" result="shade"/>
+      <feComposite in="shade" in2="d" operator="in" result="shadeIn"/>
+      <feBlend in="shadeIn" in2="d" mode="soft-light"/>
     </filter>
     <clipPath id="clip-pole"><rect x="0" y="0" width="46" height="797"/></clipPath>
     <clipPath id="clip-cloth"><rect x="42" y="0" width="585" height="797"/></clipPath>

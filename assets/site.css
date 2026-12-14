@@ -470,8 +470,8 @@ header nav{display:flex;gap:22px}
 
 /* Hero standard (photo, cinematic) */
 .standard{overflow:visible;filter:grayscale(.25) sepia(.1) brightness(.74) contrast(1.16) drop-shadow(0 34px 44px rgba(0,0,0,.85)) drop-shadow(0 8px 12px rgba(0,0,0,.6))}
-.standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 6s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-2deg) scaleX(.978)}}
+.standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 12s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-.7deg)}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
 .hero-art{position:relative;isolation:isolate}
 .hero-art .standard{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%)}
@@ -496,11 +496,11 @@ header nav{display:flex;gap:22px}
 .standard .tassel .collar{fill:url(#silkV);stroke:rgba(70,52,24,.5);stroke-width:.6}
 .standard .tassel .threads path{fill:none;stroke:#d9bd7e;stroke-width:1.1}
 .standard .tassel .hem{fill:none;stroke:rgba(240,220,170,.5);stroke-width:.8}
-.standard .cordsway{transform-box:view-box;transform-origin:26px 106px;animation:cordsway 6s ease-in-out infinite}
+.standard .cordsway{transform-box:view-box;transform-origin:26px 106px;animation:cordsway 10s ease-in-out infinite}
 @keyframes cordsway{0%,100%{transform:rotate(1.2deg)}50%{transform:rotate(-2.2deg)}}
 .standard .cord1{stroke:url(#silk);stroke-width:3.4}
 .standard .knot-wrap2{fill:none;stroke:#d8bd82;stroke-width:2.2;stroke-linecap:round}
-.standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 6s ease-in-out infinite}
+.standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 10s ease-in-out infinite}
 @keyframes tassel{0%,100%{transform:rotate(2deg)}50%{transform:rotate(-3deg)}}
 .standard .finial .blade{fill:url(#silkV);stroke:rgba(70,52,24,.7);stroke-width:.8}
 .standard .finial .filig{fill:none;stroke:rgba(60,44,18,.75);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
