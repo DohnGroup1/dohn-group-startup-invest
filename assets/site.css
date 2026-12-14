@@ -496,10 +496,12 @@ header nav{display:flex;gap:22px}
 .standard .tassel .collar{fill:url(#silkV);stroke:rgba(70,52,24,.5);stroke-width:.6}
 .standard .tassel .threads path{fill:none;stroke:#d9bd7e;stroke-width:1.1}
 .standard .tassel .hem{fill:none;stroke:rgba(240,220,170,.5);stroke-width:.8}
-.standard .cordsway{transform-box:view-box;transform-origin:40px 112px;animation:cordsway 6s ease-in-out infinite}
-@keyframes cordsway{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-1.8deg) scaleX(.98)}}
+.standard .cordsway{transform-box:view-box;transform-origin:26px 106px;animation:cordsway 6s ease-in-out infinite}
+@keyframes cordsway{0%,100%{transform:rotate(1.2deg)}50%{transform:rotate(-2.2deg)}}
+.standard .cord1{stroke:url(#silk);stroke-width:3.4}
+.standard .knot-wrap2{fill:none;stroke:#d8bd82;stroke-width:2.2;stroke-linecap:round}
 .standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 6s ease-in-out infinite}
-@keyframes tassel{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(6deg)}}
+@keyframes tassel{0%,100%{transform:rotate(2deg)}50%{transform:rotate(-3deg)}}
 .standard .finial .blade{fill:url(#silkV);stroke:rgba(70,52,24,.7);stroke-width:.8}
 .standard .finial .filig{fill:none;stroke:rgba(60,44,18,.75);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
 .standard .finial .fer{fill:url(#silkV);stroke:rgba(70,52,24,.6);stroke-width:.6}
