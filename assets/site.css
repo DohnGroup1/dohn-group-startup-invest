@@ -650,10 +650,10 @@ section{padding:112px 0}
 .net.net-hero .netmap{width:100%;max-width:540px}
 .net.net-hero .net-cap{font-size:.7rem;max-width:none;margin-top:18px}
 .about-wrap.solo{display:block}
-.founder-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);gap:40px;align-items:center}
-.founder-wrap .hero-art .standard{max-width:200px}
-.founder-wrap .motto{margin:-14px 0 0 18px}
-.founder-wrap .motto.typo .motto-script{font-size:.74rem;padding:0 6px}
-@media (max-width:960px){.founder-wrap .hero-art .standard{max-width:170px}}
+.founder-wrap{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:32px;align-items:center}
+.founder-wrap .hero-art .standard{max-width:125px}
+.founder-wrap .motto{margin:-6px 0 0 0;width:100%;text-align:center}
+.founder-wrap .motto.typo .motto-script{font-size:.64rem;padding:0;white-space:normal;letter-spacing:.06em}
+@media (max-width:960px){.founder-wrap .hero-art .standard{max-width:110px}}
 @media (max-width:960px){.founder-wrap{grid-template-columns:1fr}.founder-wrap .hero-art{order:-1}}
 @media (max-width:860px){.hero-net{order:2;margin-top:10px}}
