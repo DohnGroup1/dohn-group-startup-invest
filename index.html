@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Noto+Sans+KR:wght@400;500;600&family=Song+Myung&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<script>try{var a=new URLSearchParams(location.search).get("accent");if(a)document.documentElement.dataset.accent=a}catch(e){}</script>
 </head>
 <body>
 
@@ -38,14 +39,22 @@
   </header>
 
   <main>
-    <section class="hero" style="border-top:none; padding-top:60px;">
+    <section class="hero">
       <div class="hero-grid">
       <div class="hero-text">
       <p class="eyebrow" data-i18n="hero.eyebrow">Private Holding</p>
       <h1 data-i18n-html="hero.title">Quiet capital. <em>Considered positions.</em></h1>
       <p class="lede" data-i18n="hero.lede">Four to five long-term positions a year, from pre-seed to early Series A. Patient capital for great founder teams across Europe and Asia.</p>
+      <div class="hero-cta">
+        <a class="btn btn-metal" href="#contact"><span data-i18n="hero.cta1">Pitch your company</span> <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#portfolio"><span data-i18n="hero.cta2">View portfolio</span> <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="chips" role="list">
+        <li data-i18n="hero.c1">Pre-seed to Series A</li>
+        <li data-i18n="hero.c2">Own capital only</li>
+        <li data-i18n="hero.c3">Europe × Asia</li>
+      </ul>
 
-      
       </div>
       <div class="hero-net">
         <div class="net net-hero">
@@ -59,6 +68,7 @@
     <section id="approach">
       <div class="section-head">
         <div class="label" data-i18n="approach.label">Approach</div>
+        <h2 class="section-title big" data-i18n="approach.title">How we invest.</h2>
         <div class="principles">
           <div class="principle">
             <span class="mark"></span>
@@ -338,6 +348,7 @@
 </svg></span><span>© 2026 Dohn Group</span></span>
     
     <span data-i18n="footer.note">Private holding entity. Not an offer to invest.</span>
+    <div class="giant" aria-hidden="true">Dohn Group</div>
   </footer>
 
   <script src="/assets/i18n.js" defer></script>
