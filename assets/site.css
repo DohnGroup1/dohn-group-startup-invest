@@ -815,3 +815,7 @@ footer .giant{font-size:min(15.4vw,13.6rem)}
 footer{overflow:hidden}
 @media (max-width:520px){footer .giant{font-size:17.2vw;letter-spacing:-.065em}}
 html,body{overflow-x:clip}
+/* footer wordmark: quieter, whiter */
+footer .giant{font-weight:500;letter-spacing:-.05em;font-size:min(11vw,9.4rem);opacity:1;
+  background:linear-gradient(180deg,rgba(238,238,236,.92) 0%,rgba(238,238,236,.55) 70%,rgba(238,238,236,.18) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:28px}
+@media (max-width:520px){footer .giant{font-size:12.6vw;letter-spacing:-.05em}}

@@ -97,3 +97,6 @@
     }).finally(function () { btn.disabled = false; });
   });
 })();
+
+/* CTA with preset topic */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-topic]');if(!a)return;var sel=document.getElementById('f-type');if(sel){sel.value=a.getAttribute('data-topic');}});
