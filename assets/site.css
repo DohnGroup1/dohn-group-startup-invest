@@ -947,3 +947,4 @@ main>section.hero{padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(48px,6v
 .faq-grid .section-title{font-size:clamp(2rem,3.4vw,3rem)}
 .section-title{margin-bottom:clamp(28px,3vw,40px)}
 #approach{padding-bottom:clamp(28px,3vw,44px)}
+.motto.typo .motto-script::before{content:none}
