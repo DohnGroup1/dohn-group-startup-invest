@@ -576,3 +576,8 @@ blockquote cite::before{content:"";display:inline-block;width:22px;height:1px;ba
 .motto.typo{margin-top:-22px}
 .motto.typo .motto-script{font-family:'Space Grotesk','Noto Sans KR',sans-serif;font-size:.86rem;font-weight:400;letter-spacing:.08em;line-height:1.5;color:var(--muted);text-shadow:none;padding:0 18px;-webkit-mask-image:none;mask-image:none}
 .motto.typo .motto-script::before{content:"*";color:var(--muted);opacity:.8;margin-right:.45em;font-weight:400}
+
+.motto.typo a.motto-script{text-decoration:none;cursor:pointer;transition:color .2s}
+.motto.typo a.motto-script:hover{color:var(--ink)}
+.motto-note{max-width:58ch;margin:34px auto 0;font-family:'Inter','Noto Sans KR',sans-serif;font-size:.84rem;line-height:1.75;color:var(--muted);text-align:center;scroll-margin-top:120px}
+html:lang(ko) .motto-note{word-break:keep-all}
