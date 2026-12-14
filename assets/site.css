@@ -589,7 +589,7 @@ html:lang(ko) .motto-note{word-break:keep-all}
 .netmap .ink{fill:none;stroke:rgba(222,204,160,.78);stroke-width:.65;stroke-linejoin:round;stroke-linecap:round}
 .netmap .ink2{fill:none;stroke:rgba(222,204,160,.28);stroke-width:.35;stroke-linejoin:round}
 .netmap .arc{fill:none;stroke:rgba(222,204,160,.22);stroke-width:.5}
-.netmap .flow{fill:none;stroke:rgba(244,232,204,.85);stroke-width:.9;stroke-linecap:round;stroke-dasharray:5 400;stroke-dashoffset:405;animation:netflow 8.4s linear infinite}
+.netmap .flow{fill:none;stroke:rgba(246,236,212,.9);stroke-width:.7;stroke-linecap:round;stroke-dasharray:5 400;stroke-dashoffset:405;animation:netflow 8.4s linear infinite}
 @keyframes netflow{to{stroke-dashoffset:0}}
 .netmap .dot{fill:#efe2c2}
 .netmap text{font-family:'JetBrains Mono','Noto Sans KR',monospace;font-size:6.6px;letter-spacing:.22em;text-transform:uppercase;fill:rgba(206,194,166,.8)}
