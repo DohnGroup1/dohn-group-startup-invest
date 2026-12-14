@@ -643,3 +643,15 @@ section{padding:112px 0}
 @media (max-width:400px){
   .lang-menu{right:-6px}
 }
+
+/* Layout swap: network map in hero, flag next to founder */
+.hero-net{display:flex;justify-content:center;align-items:center;width:100%}
+.net.net-hero{border-left:0;padding-left:0;align-items:center;text-align:center;width:100%}
+.net.net-hero .netmap{width:100%;max-width:540px}
+.net.net-hero .net-cap{font-size:.7rem;max-width:none;margin-top:18px}
+.about-wrap.solo{display:block}
+.founder-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:40px;align-items:center}
+.founder-wrap .hero-art .standard{max-width:340px}
+.founder-wrap .motto{margin-left:30px}
+@media (max-width:960px){.founder-wrap{grid-template-columns:1fr}.founder-wrap .hero-art{order:-1}}
+@media (max-width:860px){.hero-net{order:2;margin-top:10px}}
