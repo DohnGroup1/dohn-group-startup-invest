@@ -470,8 +470,8 @@ header nav{display:flex;gap:22px}
 
 /* Hero standard (photo, cinematic) */
 .standard{overflow:visible;filter:grayscale(.25) sepia(.1) brightness(.74) contrast(1.16) drop-shadow(0 34px 44px rgba(0,0,0,.85)) drop-shadow(0 8px 12px rgba(0,0,0,.6))}
-.standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 7s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-1.4deg) scaleX(.985)}}
+.standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-2deg) scaleX(.978)}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
 .hero-art{position:relative;isolation:isolate}
 .hero-art .standard{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%)}
@@ -496,6 +496,12 @@ header nav{display:flex;gap:22px}
 .standard .tassel .collar{fill:url(#silkV);stroke:rgba(70,52,24,.5);stroke-width:.6}
 .standard .tassel .threads path{fill:none;stroke:#d9bd7e;stroke-width:1.1}
 .standard .tassel .hem{fill:none;stroke:rgba(240,220,170,.5);stroke-width:.8}
-.standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 7s ease-in-out infinite}
-@keyframes tassel{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}
-@media (prefers-reduced-motion:reduce){.standard .tassel{animation:none}}
+.standard .cordsway{transform-box:view-box;transform-origin:40px 112px;animation:cordsway 6s ease-in-out infinite}
+@keyframes cordsway{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-1.8deg) scaleX(.98)}}
+.standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 6s ease-in-out infinite}
+@keyframes tassel{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(6deg)}}
+.standard .finial .blade{fill:url(#silkV);stroke:rgba(70,52,24,.7);stroke-width:.8}
+.standard .finial .filig{fill:none;stroke:rgba(60,44,18,.75);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+.standard .finial .fer{fill:url(#silkV);stroke:rgba(70,52,24,.6);stroke-width:.6}
+.standard .finial .pearl{fill:#f2dfae}
+@media (prefers-reduced-motion:reduce){.standard .tassel,.standard .cordsway{animation:none}}
