@@ -933,3 +933,17 @@ header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.
 .principle::before,.steps .n{margin-bottom:0;padding-bottom:36px}
 @media (max-width:860px){.principle::before,.steps .n{padding-bottom:18px}}
 footer .giant{display:none}
+
+/* elegance pass: balanced headlines, even rhythm */
+h1,h2,.section-title,.nb-title,blockquote,.contact-title,.principle h3,.tcard h3{text-wrap:balance}
+p,.faq summary{text-wrap:pretty}
+main>section{padding-top:clamp(56px,7vw,104px);padding-bottom:clamp(56px,7vw,104px)}
+main>section.hero{padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(48px,6vw,88px)}
+#challenge{padding-bottom:clamp(28px,3vw,44px)}
+#approach{padding-top:clamp(28px,3vw,44px)}
+#plan{padding-top:clamp(28px,3vw,44px)}
+#sectors{padding-top:clamp(8px,2vw,24px);padding-bottom:0}
+#outcome{padding-bottom:clamp(40px,5vw,72px)}
+.faq-grid .section-title{font-size:clamp(2rem,3.4vw,3rem)}
+.section-title{margin-bottom:clamp(28px,3vw,40px)}
+#approach{padding-bottom:clamp(28px,3vw,44px)}
