@@ -470,7 +470,7 @@ header nav{display:flex;gap:22px}
 .contact-title .serif{font-size:1.08em}
 
 /* Hero standard (photo, cinematic) */
-.standard{overflow:visible;filter:grayscale(.18) sepia(.06) brightness(.66) contrast(1.1) drop-shadow(0 46px 56px rgba(0,0,0,.95)) drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(24px 0 36px rgba(0,0,0,.6))}
+.standard{overflow:visible;filter:grayscale(.2) sepia(.06) brightness(.58) contrast(1.1) drop-shadow(0 46px 56px rgba(0,0,0,.95)) drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(24px 0 36px rgba(0,0,0,.6))}
 .standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 12s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:none}50%{transform:none}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
@@ -529,18 +529,27 @@ footer .seal{display:flex;align-items:center}
 .car-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(238,238,236,.22);background:transparent;color:var(--ink);font-size:1rem;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
 .car-btn:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 
-/* Language toggle */
+/* Language toggle (pill + menu) */
 header nav{align-items:center}
-.lang{display:inline-flex;gap:2px;margin-left:6px;border:1px solid var(--line);border-radius:999px;padding:2px}
-.lang button{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 8px;cursor:pointer;transition:color .2s,background .2s}
-.lang button:hover{color:var(--ink)}
-.lang button[aria-pressed="true"]{color:#14161a;background:var(--accent)}
+.lang{position:relative;margin-left:8px}
+.lang-btn{display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.88rem;font-weight:600;letter-spacing:.02em;color:var(--ink);background:rgba(238,238,236,.1);border:1px solid rgba(238,238,236,.22);border-radius:999px;padding:9px 14px 9px 12px;cursor:pointer;transition:background .2s,border-color .2s}
+.lang-btn:hover,.lang-btn[aria-expanded="true"]{background:rgba(238,238,236,.18);border-color:rgba(238,238,236,.4)}
+.lang-btn .chev{opacity:.7;transition:transform .2s}
+.lang-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 10px);min-width:180px;background:#1d2026;border:1px solid rgba(238,238,236,.14);border-radius:16px;padding:6px;box-shadow:0 24px 48px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .18s,transform .18s,visibility .18s;z-index:20}
+.lang.open .lang-menu{opacity:1;visibility:visible;transform:none}
+.lang-menu button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;font-family:'Inter','Noto Sans KR',sans-serif;font-size:.92rem;color:var(--ink);background:transparent;border:0;border-radius:10px;padding:11px 12px;cursor:pointer;text-align:left}
+.lang-menu button:hover{background:rgba(238,238,236,.08)}
+.lang-menu button i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--muted)}
+.lang-menu button[aria-checked="true"]{background:var(--accent-soft)}
+.lang-menu button[aria-checked="true"] i{color:var(--accent)}
+.lang-menu button[aria-checked="true"] i::before{content:"✓ "}
 html:lang(ko) body{font-family:'Inter','Noto Sans KR',sans-serif}
 html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(ko) blockquote{font-family:'Space Grotesk','Noto Sans KR',sans-serif;word-break:keep-all}
 html:lang(ko) p{word-break:keep-all}
 html:lang(ko) .serif{font-family:inherit;font-style:normal;font-weight:500;color:#a8aeb6}
 html:lang(ko) h1 em,html:lang(ko) .section-title em{font-style:normal}
 /* pole, finial and cord: matte, darker */
-.standard .finial{filter:brightness(.4) saturate(.5) contrast(.9)}
-.standard .cord{filter:brightness(.48) saturate(.5)}
-.standard image[clip-path="url(#clip-pole)"]{filter:brightness(.62) saturate(.6) contrast(.92)}
+.standard .finial{filter:brightness(.28) saturate(.4) contrast(.9)}
+.standard .cord{filter:brightness(.34) saturate(.45)}
+.standard image[clip-path="url(#clip-pole)"],.standard .pole-ext{filter:brightness(.36) saturate(.45) contrast(.9)}

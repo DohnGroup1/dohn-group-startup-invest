@@ -123,7 +123,8 @@
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = t(el.getAttribute('data-i18n'), lang); if (v != null) el.textContent = v; });
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) { var v = t(el.getAttribute('data-i18n-html'), lang); if (v != null) el.innerHTML = v; });
     document.querySelectorAll('[data-i18n-ph]').forEach(function (el) { var v = t(el.getAttribute('data-i18n-ph'), lang); if (v != null) el.setAttribute('placeholder', v); });
-    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+    document.querySelectorAll('.lang-menu button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+    var cur = document.querySelector('.lang-cur'); if (cur) cur.textContent = lang.toUpperCase();
     try { localStorage.setItem('dg-lang', lang); } catch (e) {}
     window.DG_LANG = lang;
   }
@@ -134,8 +135,13 @@
     try { lang = localStorage.getItem('dg-lang') || 'en'; } catch (e) {}
     if (!/^(en|de|ko)$/.test(lang)) lang = 'en';
     apply(lang);
-    document.querySelectorAll('.lang button').forEach(function (b) {
-      b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); });
+    var wrap = document.querySelector('.lang'), btn = document.querySelector('.lang-btn');
+    function setOpen(o) { if (!wrap) return; wrap.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+    if (btn) btn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!wrap.classList.contains('open')); });
+    document.querySelectorAll('.lang-menu button').forEach(function (b) {
+      b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); setOpen(false); });
     });
+    document.addEventListener('click', function (e) { if (wrap && !wrap.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
   });
 })();
