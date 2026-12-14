@@ -24,3 +24,10 @@ create index if not exists inquiries_created_idx  on public.inquiries (created_a
 
 alter table public.inquiries enable row level security;
 revoke all on public.inquiries from anon, authenticated;
+
+-- Deck uploads (PDF only, private bucket). Applied 2026-12-14.
+-- insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+--   values ('decks','decks',false,20971520,array['application/pdf']);
+-- alter table public.inquiries add column deck_path text check (deck_path is null or char_length(deck_path) <= 120);
+-- create table public.deck_uploads (id bigint generated always as identity primary key, path text not null unique,
+--   ip_hash text not null, created_at timestamptz not null default now());  -- RLS on, no policies

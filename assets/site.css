@@ -917,3 +917,13 @@ header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.
 /* speaking hero: video sits behind the portrait side */
 .sp-hero .sp-grid{position:relative}
 .sp-portrait{box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+
+/* deck upload */
+.flabel{display:block;font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+.file-drop{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 16px 8px 8px;border-radius:var(--r-sm);border:1px dashed rgba(238,238,236,.2);background:#101215;cursor:pointer;transition:border-color .2s,background .2s}
+.file-drop:hover{border-color:rgba(var(--accent-rgb),.6);background:#12151a}
+.file-drop:focus-within{outline:2px solid var(--focus);outline-offset:2px}
+.file-drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.file-btn{flex:none;padding:9px 16px;border-radius:999px;background:rgba(var(--accent-rgb),.14);border:1px solid rgba(var(--accent-rgb),.35);color:var(--ink);font-size:.86rem}
+.file-name{font-size:.86rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.file-name.has{color:var(--ink)}

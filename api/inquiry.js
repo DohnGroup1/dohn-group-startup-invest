@@ -8,6 +8,7 @@
 //   IP_HASH_SALT               any random string (used to hash IPs for rate limiting)
 
 const crypto = require('crypto');
+const { checkPdf } = require('./_pdf');
 
 const ALLOWED_HOSTS = ['dohngroup.com', 'www.dohngroup.com'];
 const TYPES = ['pitch', 'partnership', 'speaking', 'press', 'article', 'other'];
@@ -56,6 +57,8 @@ module.exports = async function handler(req, res) {
     consent: body.consent === true,
     user_agent: clean(req.headers['user-agent'] || '', 300) || null,
   };
+  const deckPath = clean(body.deck_path, 120);
+  if (deckPath && !/^\d{4}-\d{2}\/[0-9a-f-]{36}\.pdf$/.test(deckPath)) return res.status(400).json({ error: 'Invalid deck upload.' });
 
   if (!row.name || row.name.length < 2) return res.status(400).json({ error: 'Please enter your name.' });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(row.email)) return res.status(400).json({ error: 'Please enter a valid email.' });
@@ -80,6 +83,24 @@ module.exports = async function handler(req, res) {
       if (Array.isArray(recent) && recent.length >= MAX_PER_HOUR) {
         return res.status(429).json({ error: 'Too many messages. Please try again later or email alex@dohngroup.com.' });
       }
+    }
+
+    // Uploaded deck: must belong to this visitor, be a real PDF and carry no active content.
+    if (deckPath) {
+      const own = await fetch(`${url}/rest/v1/deck_uploads?select=id&path=eq.${encodeURIComponent(deckPath)}&ip_hash=eq.${row.ip_hash}`, { headers });
+      const ownRows = own.ok ? await own.json() : [];
+      if (!Array.isArray(ownRows) || !ownRows.length) return res.status(400).json({ error: 'Deck upload not found. Please upload again.' });
+      const obj = await fetch(`${url}/storage/v1/object/authenticated/decks/${deckPath}`, { headers: { apikey: key, Authorization: 'Bearer ' + key } });
+      if (!obj.ok) return res.status(400).json({ error: 'Deck upload not found. Please upload again.' });
+      const verdict = checkPdf(Buffer.from(await obj.arrayBuffer()));
+      if (!verdict.ok) {
+        await fetch(`${url}/storage/v1/object/decks/${deckPath}`, { method: 'DELETE', headers: { apikey: key, Authorization: 'Bearer ' + key } }).catch(() => {});
+        console.warn('Deck rejected', deckPath, verdict.reason);
+        return res.status(400).json({ code: verdict.reason === 'active_content' ? 'deck_active' : 'deck_invalid', error: verdict.reason === 'active_content'
+          ? 'This PDF contains active content (e.g. scripts or embedded files) and was rejected. Please export a plain PDF or share a link.'
+          : 'This file is not a valid PDF. Please upload a PDF or share a link.' });
+      }
+      row.deck_path = deckPath;
     }
 
     const ins = await fetch(`${url}/rest/v1/inquiries`, {

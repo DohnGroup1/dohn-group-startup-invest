@@ -21,7 +21,7 @@
     <nav aria-label="Main">
       <a class="hide-sm" href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
       <a class="hide-sm" href="#insights" data-i18n="nav.insights">Insights</a>
-      <a class="hide-sm" href="/speaking/" data-i18n="nav.speaking">Speaking &amp; Media</a>
+      <a class="hide-sm" href="/speaking/" data-i18n="nav.speaking">Speaking &amp; Press</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
       <div class="lang">
         <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language">
@@ -321,7 +321,7 @@
           <details><summary data-i18n="q3">Do you take board seats or control?</summary><p data-i18n="a3">No. We hold minority stakes and support the founders without taking control.</p></details>
           <details><summary data-i18n="q4">Where does the capital come from?</summary><p data-i18n="a4">Only our own. Dohn Group is a private holding, not a fund: no fees, no outside investors.</p></details>
           <details><summary data-i18n="q5">How can I share my company?</summary><p data-i18n="a5">Via the contact form below, with your deck shared as a link.</p></details>
-          <details><summary data-i18n="q7">Can I request a talk, interview or article?</summary><p data-i18n-html="a7">Yes. Topics, formats and a press kit are on the <a href="/speaking/">Speaking &amp; Media</a> page, which also has its own request form.</p></details>
+          <details><summary data-i18n="q7">Can I request a talk, interview or article?</summary><p data-i18n-html="a7">Yes. Topics, formats and a press kit are on the <a href="/speaking/">Speaking &amp; Press</a> page, which also has its own request form.</p></details>
           <details><summary data-i18n="q6">Can partners and investors reach out too?</summary><p data-i18n="a6">Yes. Please select “Partnership” in the contact form.</p></details>
         </div>
       </div>
@@ -337,7 +337,7 @@
             <div class="field"><label for="f-name" data-i18n="f.name">Name *</label><input id="f-name" name="name" required maxlength="120" autocomplete="name" /></div>
             <div class="field"><label for="f-email" data-i18n="f.email">Email *</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
             <div class="field"><label for="f-company" data-i18n="f.company">Company</label><input id="f-company" name="company" maxlength="160" autocomplete="organization" /></div>
-            <div class="field"><label for="f-website" data-i18n="f.deck">Deck or link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" data-i18n-ph="f.deckph" /></div>
+            <div class="field"><label for="f-website" data-i18n="f.deck">Deck link</label><input id="f-website" name="website" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" data-i18n-ph="f.deckph" /></div>
             <div class="field"><label for="f-type" data-i18n="f.topic">Topic *</label>
               <select id="f-type" name="type" required>
                 <option value="pitch" data-i18n="f.o1">Pitch / investment</option>
@@ -357,7 +357,11 @@
                 <option>Later / other</option>
               </select>
             </div>
-            <p class="field full form-hint" data-i18n="f.hint">For pitches, please share your deck as a link (DocSend, Drive, Dropbox). No file uploads.</p>
+            <div class="field full"><span class="flabel" data-i18n="f.file">Deck as PDF (optional, max. 20 MB)</span>
+              <label class="file-drop" for="f-deckfile"><input id="f-deckfile" type="file" accept="application/pdf,.pdf" />
+                <span class="file-btn" data-i18n="f.choose">Choose PDF</span><span class="file-name" data-i18n="f.nofile">No file selected</span></label>
+            </div>
+            <p class="field full form-hint" data-i18n="f.hint">For pitches: upload your deck as a PDF or share a link (DocSend, Google Drive, Dropbox). Files are checked and stored privately.</p>
             <div class="field full"><label for="f-message" data-i18n="f.message">Message *</label><textarea id="f-message" name="message" required minlength="20" maxlength="4000"></textarea></div>
             <div class="hp" aria-hidden="true"><label for="f-fax">Leave empty</label><input id="f-fax" name="fax" tabindex="-1" autocomplete="off" /></div>
             <label class="consent"><input type="checkbox" name="consent" required /> <span data-i18n="f.consent">I agree that Dohn Group may store my details to answer this inquiry. They are not shared with third parties.</span></label>
