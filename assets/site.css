@@ -484,3 +484,18 @@ header nav{display:flex;gap:22px}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;justify-content:flex-start}.hero-art .standard{max-width:260px}}
 @media (prefers-reduced-motion:reduce){.hero-art .standard{animation:none;opacity:1;transform:none}}
 .hero-art .standard{max-width:430px}
+
+/* New silk cord + tassel */
+.standard .cord path{fill:none;stroke-linecap:round}
+.standard .cord-shadow path{stroke:rgba(0,0,0,.55);stroke-width:7;filter:blur(2px);transform:translate(0,3px)}
+.standard .cord-body path{stroke:url(#silk);stroke-width:4.2}
+.standard .cord-twist path{stroke:rgba(255,248,226,.55);stroke-width:4.2;stroke-dasharray:1.6 3.2}
+.standard .knot{fill:url(#silkV);stroke:rgba(70,52,24,.6);stroke-width:.8}
+.standard .knot-wrap{fill:none;stroke:rgba(255,246,220,.6);stroke-width:.9}
+.standard .tassel .cap{fill:url(#silkV);stroke:rgba(70,52,24,.5);stroke-width:.7}
+.standard .tassel .collar{fill:url(#silkV);stroke:rgba(70,52,24,.5);stroke-width:.6}
+.standard .tassel .threads path{fill:none;stroke:#d9bd7e;stroke-width:1.1}
+.standard .tassel .hem{fill:none;stroke:rgba(240,220,170,.5);stroke-width:.8}
+.standard .tassel{transform-box:fill-box;transform-origin:50% 0;animation:tassel 7s ease-in-out infinite}
+@keyframes tassel{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.standard .tassel{animation:none}}

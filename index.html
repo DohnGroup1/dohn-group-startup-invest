@@ -48,7 +48,7 @@
       </svg>
       </div>
       <div class="hero-art">
-<svg class="standard photo" viewBox="0 0 627 796" role="img" aria-label="Historic swallowtail standard with crown and laurel">
+<svg class="standard photo" viewBox="0 0 627 797" role="img" aria-label="Historic swallowtail standard with crown and laurel">
   <defs>
     <filter id="ripple" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="1" seed="5" result="w">
@@ -56,13 +56,38 @@
       </feTurbulence>
       <feDisplacementMap in="SourceGraphic" in2="w" scale="10" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
-    <clipPath id="clip-pole"><rect x="0" y="0" width="46" height="796"/></clipPath>
-    <clipPath id="clip-cloth"><rect x="40" y="0" width="588" height="796"/></clipPath>
+    <clipPath id="clip-pole"><rect x="0" y="0" width="46" height="797"/></clipPath>
+    <clipPath id="clip-cloth"><rect x="40" y="0" width="587" height="797"/></clipPath>
+    <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e3b4"/><stop offset=".45" stop-color="#cfae6a"/><stop offset="1" stop-color="#8a6c37"/>
+    </linearGradient>
+    <linearGradient id="silkV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6c37"/><stop offset=".5" stop-color="#f0dba6"/><stop offset="1" stop-color="#8a6c37"/>
+    </linearGradient>
   </defs>
-  <image href="/assets/standard.webp" width="627" height="796" clip-path="url(#clip-pole)"/>
+  <image href="/assets/standard.webp" width="627" height="797" clip-path="url(#clip-pole)"/>
   <g filter="url(#ripple)"><g class="sway">
-    <image href="/assets/standard.webp" width="627" height="796" clip-path="url(#clip-cloth)"/>
+    <image href="/assets/standard.webp" width="627" height="797" clip-path="url(#clip-cloth)"/>
   </g></g>
+  <g class="cord">
+    <g class="cord-shadow">
+      <path d="M34,103 C130,70 300,64 412,97"/><path d="M34,115 C140,94 300,94 412,104"/><path d="M418,101 C440,99 455,106 462,122"/>
+    </g>
+    <g class="cord-body">
+      <path d="M34,103 C130,70 300,64 412,97"/><path d="M34,115 C140,94 300,94 412,104"/><path d="M418,101 C440,99 455,106 462,122"/>
+    </g>
+    <g class="cord-twist">
+      <path d="M34,103 C130,70 300,64 412,97"/><path d="M34,115 C140,94 300,94 412,104"/><path d="M418,101 C440,99 455,106 462,122"/>
+    </g>
+    <ellipse class="knot" cx="415" cy="100.5" rx="7" ry="9"/>
+    <path class="knot-wrap" d="M409,96 C413,94 418,94 421,96 M408.5,100.5 C413,98.5 418,98.5 421.5,100.5 M409,105 C413,103 418,103 421,105"/>
+    <g class="tassel">
+      <path class="cap" d="M462,120 C468,120 472,128 471,136 L453,136 C452,128 456,120 462,120 Z"/>
+      <rect class="collar" x="451" y="135" width="22" height="7" rx="3"/>
+      <g class="threads"><path d="M452.0,142 C452.0,158 443.9,164 443.9,183.6" opacity="0.97"/><path d="M452.8,142 C452.8,158 445.4,164 445.4,183.1" opacity="0.81"/><path d="M453.6,142 C453.6,158 446.3,164 446.3,183.1" opacity="0.83"/><path d="M454.4,142 C454.4,158 448.9,164 448.9,178.9" opacity="0.69"/><path d="M455.2,142 C455.2,158 449.0,164 449.0,186.1" opacity="0.86"/><path d="M456.0,142 C456.0,158 450.3,164 450.3,187.8" opacity="0.98"/><path d="M456.8,142 C456.8,158 453.0,164 453.0,184.2" opacity="0.62"/><path d="M457.6,142 C457.6,158 453.2,164 453.2,183.3" opacity="0.58"/><path d="M458.4,142 C458.4,158 455.0,164 455.0,180.4" opacity="0.56"/><path d="M459.2,142 C459.2,158 457.0,164 457.0,182.4" opacity="0.93"/><path d="M460.0,142 C460.0,158 458.5,164 458.5,184.4" opacity="0.77"/><path d="M460.8,142 C460.8,158 460.3,164 460.3,182.6" opacity="0.68"/><path d="M461.6,142 C461.6,158 462.4,164 462.4,188.0" opacity="0.93"/><path d="M462.4,142 C462.4,158 463.3,164 463.3,181.2" opacity="0.65"/><path d="M463.2,142 C463.2,158 463.9,164 463.9,178.7" opacity="0.89"/><path d="M464.0,142 C464.0,158 465.6,164 465.6,186.5" opacity="0.72"/><path d="M464.8,142 C464.8,158 468.1,164 468.1,186.5" opacity="0.55"/><path d="M465.6,142 C465.6,158 468.1,164 468.1,187.1" opacity="0.76"/><path d="M466.4,142 C466.4,158 471.1,164 471.1,182.0" opacity="0.58"/><path d="M467.2,142 C467.2,158 471.8,164 471.8,185.8" opacity="0.67"/><path d="M468.0,142 C468.0,158 472.2,164 472.2,181.3" opacity="0.98"/><path d="M468.8,142 C468.8,158 475.0,164 475.0,179.2" opacity="0.66"/><path d="M469.6,142 C469.6,158 475.1,164 475.1,178.6" opacity="0.91"/><path d="M470.4,142 C470.4,158 476.7,164 476.7,183.6" opacity="0.75"/><path d="M471.2,142 C471.2,158 478.2,164 478.2,185.3" opacity="0.61"/><path d="M472.0,142 C472.0,158 480.5,164 480.5,179.2" opacity="0.74"/></g>
+      <path class="hem" d="M444,184 C452,188 470,188 482,183"/>
+    </g>
+  </g>
 </svg>
 
       </div>
