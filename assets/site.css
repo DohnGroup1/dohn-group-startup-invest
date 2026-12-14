@@ -478,6 +478,9 @@ header nav{display:flex;gap:22px}
 .standard .lf{fill:rgba(212,191,138,.28);stroke:#d4bf8a;stroke-width:.7}
 .standard .pearl{fill:#d4bf8a}
 .standard .fillo{fill:rgba(20,22,26,.35)}
+.standard .bw{fill:rgba(16,13,10,.88);stroke:rgba(212,191,138,.55);stroke-width:.45}
+.standard .bl{fill:none;stroke:rgba(212,191,138,.4);stroke-width:.4}
+.standard .orb{fill:none;stroke:#d4bf8a;stroke-width:.7}
 .standard .mono{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:58px;fill:#d4bf8a}
 .standard .cy{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:13px;fill:#d4bf8a;opacity:.8}
 .standard .rib{fill:rgba(20,22,26,.55);stroke:#d4bf8a;stroke-width:1}
