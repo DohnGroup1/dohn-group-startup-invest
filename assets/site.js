@@ -100,3 +100,19 @@
 
 /* CTA with preset topic */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-topic]');if(!a)return;var sel=document.getElementById('f-type');if(sel){sel.value=a.getAttribute('data-topic');}});
+
+/* hero background video: subtle, lighter on mobile, off for reduced motion / data saver */
+(function(){
+  var v=document.querySelector('.hero-bg video'); if(!v) return;
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var save=navigator.connection&&navigator.connection.saveData;
+  if(rm||save) return;
+  var mob=window.matchMedia&&matchMedia('(max-width: 860px)').matches;
+  v.src=mob?v.getAttribute('data-src-m'):v.getAttribute('data-src-d');
+  v.muted=true;
+  var go=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};
+  v.addEventListener('canplay',function(){v.classList.add('on');},{once:true});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?go():v.pause();});},{threshold:0.05}).observe(v);
+  } else go();
+})();
