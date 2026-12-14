@@ -556,8 +556,8 @@ html:lang(ko) h1 em,html:lang(ko) .section-title em{font-style:normal}
 
 /* Handwritten motto under the flag */
 .hero-art{flex-direction:column;align-items:center}
-.motto{margin:-46px 0 0 40px;text-align:center;position:relative;z-index:3;opacity:0;animation:standard-in 2s 1.2s ease forwards}
-.motto-script{display:block;font-family:'Herr Von Muellerhoff',cursive;font-size:clamp(1.9rem,3vw,2.7rem);line-height:1.1;color:rgba(236,228,206,.78);transform:rotate(-4deg);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.motto{margin:-40px 0 0 40px;text-align:center;position:relative;z-index:3;opacity:0;animation:standard-in 2s 1.2s ease forwards}
+.motto-script{display:block;font-family:'Herr Von Muellerhoff',cursive;font-size:clamp(1.5rem,2.1vw,1.9rem);line-height:1.1;color:rgba(236,228,206,.78);transform:rotate(-4deg);text-shadow:0 2px 14px rgba(0,0,0,.8)}
 .motto-cap{display:block;margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 @media (max-width:860px){.motto{margin:-30px 0 0 0}}
 @media (prefers-reduced-motion:reduce){.motto{animation:none;opacity:1}}
@@ -566,8 +566,6 @@ html:lang(ko) h1 em,html:lang(ko) .section-title em{font-style:normal}
 blockquote cite::before{content:"";display:inline-block;width:22px;height:1px;background:var(--accent);vertical-align:middle;margin-right:12px}
 .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
 .motto{max-width:100%}
-.motto-cap{margin-top:12px}
+.motto-cap{margin-top:8px;font-size:.6rem}
 @media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 
-/* motto hidden until approved */
-.motto{display:none !important}
