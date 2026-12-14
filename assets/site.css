@@ -666,7 +666,7 @@ section{padding:112px 0}
 /* ================================================================
    Modern layer (branch: modern). Rounded panels, floating nav,
    tight headlines, numbered cards, giant footer wordmark.
-   Accent is a variable: ?accent=sage | steel | brass for preview.
+   Accent: sage (chosen).
    ================================================================ */
 :root{
   --bg:#121417; --bg-2:#181b20; --bg-3:#1e2228;
@@ -676,14 +676,6 @@ section{padding:112px 0}
   --metal:linear-gradient(115deg,#eef4ef 0%,#a9c9b4 26%,#5e8a70 52%,#d6e6db 74%,#8fae9b 100%);
   --r-lg:32px; --r-md:24px; --r-sm:16px;
   --w:1200px;
-}
-html[data-accent=steel]{
-  --accent:#9db4dc; --accent-rgb:157,180,220; --focus:#dbe5f6;
-  --metal:linear-gradient(115deg,#f1f4fa 0%,#a9bde2 26%,#47639c 52%,#dbe3f3 74%,#8ea6cf 100%);
-}
-html[data-accent=brass]{
-  --accent:#d6b47c; --accent-rgb:214,180,124; --focus:#f2e2c3;
-  --metal:linear-gradient(115deg,#fbf3e2 0%,#e3c48e 26%,#9a7440 52%,#f4e5c4 74%,#c9a66b 100%);
 }
 body{background:
   radial-gradient(900px 520px at 88% -8%,rgba(var(--accent-rgb),.07),transparent 60%),
