@@ -470,7 +470,7 @@ header nav{display:flex;gap:22px}
 .contact-title .serif{font-size:1.08em}
 
 /* Hero standard (photo, cinematic) */
-.standard{overflow:visible;filter:grayscale(.12) sepia(.06) brightness(.78) contrast(1.14) drop-shadow(0 46px 56px rgba(0,0,0,.95)) drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(24px 0 36px rgba(0,0,0,.6))}
+.standard{overflow:visible;filter:grayscale(.18) sepia(.06) brightness(.66) contrast(1.1) drop-shadow(0 46px 56px rgba(0,0,0,.95)) drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(24px 0 36px rgba(0,0,0,.6))}
 .standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 12s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:none}50%{transform:none}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
@@ -482,7 +482,7 @@ header nav{display:flex;gap:22px}
 @keyframes standard-in{to{opacity:1}}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;justify-content:flex-start}.hero-art .standard{max-width:260px}}
 @media (prefers-reduced-motion:reduce){.hero-art .standard{animation:none;opacity:1;transform:none}}
-.hero-art .standard{max-width:430px}
+.hero-art .standard{max-width:410px}
 
 /* New silk cord + tassel */
 .standard .cord path{fill:none;stroke-linecap:round}
@@ -540,3 +540,7 @@ html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(ko) blockquote{font
 html:lang(ko) p{word-break:keep-all}
 html:lang(ko) .serif{font-family:inherit;font-style:normal;font-weight:500;color:#a8aeb6}
 html:lang(ko) h1 em,html:lang(ko) .section-title em{font-style:normal}
+/* pole, finial and cord: matte, darker */
+.standard .finial{filter:brightness(.4) saturate(.5) contrast(.9)}
+.standard .cord{filter:brightness(.48) saturate(.5)}
+.standard image[clip-path="url(#clip-pole)"]{filter:brightness(.62) saturate(.6) contrast(.92)}

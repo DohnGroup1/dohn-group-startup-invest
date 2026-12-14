@@ -24,36 +24,37 @@
     img.addEventListener('error', fail);
   });
 
-  // Portfolio carousel: slow auto-drift (left → right), arrows + swipe
+  // Portfolio carousel: slow, steady drift (left → right), arrows + swipe
   var car = document.querySelector('.carousel');
   if (car) {
     var track = car.querySelector('.carousel-track');
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var paused = false, resumeAt = 0, last = 0;
+    var SPEED = 0.014;           // px per ms (~14px/s)
+    var resumeAt = 0, last = 0, pos = 0, setByUs = false;
     function half() { return track.scrollWidth / 2; }
     function step() { var c = track.querySelector('.pf'); return c ? c.getBoundingClientRect().width + 18 : 300; }
-    function wrap() {
-      var h = half();
-      if (car.scrollLeft <= 2) car.scrollLeft += h;
-      else if (car.scrollLeft >= h * 1.5) car.scrollLeft -= h;
-    }
-    car.scrollLeft = half() / 2;
+    function norm(p) { var h = half(); while (p < h * 0.25) p += h; while (p > h * 1.25) p -= h; return p; }
+    pos = norm(half() / 2); car.scrollLeft = pos;
     function tick(t) {
       var dt = last ? Math.min(t - last, 50) : 16; last = t;
-      if (!reduce && !paused && t > resumeAt) { car.scrollLeft -= dt * 0.009; wrap(); }
+      if (!reduce && t > resumeAt) {
+        pos = norm(pos - dt * SPEED);
+        setByUs = true; car.scrollLeft = pos;
+      }
       requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
-    car.addEventListener('mouseenter', function () { paused = true; });
-    car.addEventListener('mouseleave', function () { paused = false; });
-    car.addEventListener('touchstart', function () { resumeAt = performance.now() + 6000; }, { passive: true });
-    car.addEventListener('scroll', function () { wrap(); }, { passive: true });
-    car.addEventListener('focusin', function () { paused = true; });
-    car.addEventListener('focusout', function () { paused = false; });
+    car.addEventListener('scroll', function () {
+      if (setByUs) { setByUs = false; return; }
+      if (Math.abs(car.scrollLeft - pos) > 2) { pos = norm(car.scrollLeft); if (pos !== car.scrollLeft) car.scrollLeft = pos; }
+    }, { passive: true });
+    car.addEventListener('touchstart', function () { resumeAt = performance.now() + 5000; }, { passive: true });
+    car.addEventListener('wheel', function () { resumeAt = performance.now() + 3000; }, { passive: true });
     document.querySelectorAll('.car-btn').forEach(function (b) {
       b.addEventListener('click', function () {
-        resumeAt = performance.now() + 6000;
-        car.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' });
+        resumeAt = performance.now() + 4000;
+        pos = norm(pos + Number(b.dataset.dir) * step());
+        car.scrollTo({ left: pos, behavior: 'smooth' });
       });
     });
   }
