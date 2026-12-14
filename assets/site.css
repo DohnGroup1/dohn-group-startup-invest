@@ -932,3 +932,4 @@ header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.
 .principle,.steps li{justify-content:flex-start}
 .principle::before,.steps .n{margin-bottom:0;padding-bottom:36px}
 @media (max-width:860px){.principle::before,.steps .n{padding-bottom:18px}}
+footer .giant{display:none}
