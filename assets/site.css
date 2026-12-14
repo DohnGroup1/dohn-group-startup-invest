@@ -892,3 +892,25 @@ footer .giant{font-weight:500;letter-spacing:-.05em;font-size:min(11vw,9.4rem);o
 .nb-list strong{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:1.05rem;color:var(--ink)}
 .nb-list span{font-size:.86rem;color:var(--muted)}
 @media (max-width:860px){.netband{grid-template-columns:1fr}}
+
+/* speaking & press page */
+.sp-hero{min-height:auto}
+.sp-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sp-portrait{margin:0;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:var(--bg-2);position:relative}
+.sp-portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;filter:saturate(.9)}
+.sp-portrait figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-radius:var(--r-sm);
+  background:rgba(17,19,22,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line)}
+.sp-portrait figcaption strong{font-family:'Space Grotesk',sans-serif;font-weight:500}
+.sp-portrait figcaption span{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted)}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#topics .tcard{min-height:200px}
+#formats{padding-top:clamp(24px,3vw,48px)}
+.sp-kit{margin-top:0;align-items:start}
+.sp-kit .nb-text p{margin-bottom:24px}
+.nb-list a{color:var(--ink)}
+header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.06)}
+.faq details p a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1024px){.quad{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.sp-grid{grid-template-columns:1fr}.sp-portrait{max-width:360px}}
+@media (max-width:560px){.quad{grid-template-columns:1fr}}
+#press-kit{padding-bottom:clamp(24px,3vw,40px)} #request{padding-top:clamp(24px,3vw,40px)}
