@@ -647,13 +647,15 @@ section{padding:112px 0}
 /* Layout swap: network map in hero, flag next to founder */
 .hero-net{display:flex;justify-content:center;align-items:center;width:100%}
 .net.net-hero{border-left:0;padding-left:0;align-items:center;text-align:center;width:100%}
-.net.net-hero .netmap{width:100%;max-width:540px}
+.net.net-hero .netmap{width:100%;max-width:560px}
+@media (min-width:1200px){.net.net-hero .netmap{width:118%;max-width:660px;margin-right:-14%;transform:translateX(7%)}}
 .net.net-hero .net-cap{font-size:.7rem;max-width:none;margin-top:18px}
 .about-wrap.solo{display:block}
-.founder-wrap{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:32px;align-items:center}
-.founder-wrap .hero-art .standard{max-width:125px}
+.founder-wrap{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:32px;align-items:center}
+.founder-wrap .hero-art .standard{max-width:150px}
 .founder-wrap .motto{margin:-6px 0 0 0;width:100%;text-align:center}
 .founder-wrap .motto.typo .motto-script{font-size:.64rem;padding:0;white-space:normal;letter-spacing:.06em}
-@media (max-width:960px){.founder-wrap .hero-art .standard{max-width:110px}}
+@media (max-width:960px){.founder-wrap .hero-art .standard{max-width:130px}}
 @media (max-width:960px){.founder-wrap{grid-template-columns:1fr}.founder-wrap .hero-art{order:-1}}
 @media (max-width:860px){.hero-net{order:2;margin-top:10px}}
+@media (max-width:860px){.net.net-hero .netmap{width:100%;max-width:420px;margin-right:0;transform:none}}
