@@ -659,3 +659,6 @@ section{padding:112px 0}
 @media (max-width:960px){.founder-wrap{grid-template-columns:1fr}.founder-wrap .hero-art{order:-1}}
 @media (max-width:860px){.hero-net{order:2;margin-top:10px}}
 @media (max-width:860px){.net.net-hero .netmap{width:100%;max-width:420px;margin-right:0;transform:none}}
+.founder-wrap.solo{display:block}
+.motto.motto-bio{margin:22px 0 0;text-align:left;opacity:1;animation:none}
+.motto.motto-bio .motto-script{padding:0;font-size:.8rem}
