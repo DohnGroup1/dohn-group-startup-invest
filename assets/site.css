@@ -468,29 +468,31 @@ header nav{display:flex;gap:22px}
 .contact-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 22px;max-width:14ch}
 .contact-title .serif{font-size:1.08em}
 
-/* Hero eagle (ink brush) */
-.eagle .ink{fill:#ece6d8}
-.eagle .enso{fill:rgba(236,230,216,.085)}
-.eagle .eye{fill:#14161a}
-.eagle .flag .hem{fill:none;stroke:rgba(236,230,216,.32);stroke-width:1.1;stroke-linejoin:round}
-.eagle .flag .stitch{fill:none;stroke:rgba(236,230,216,.22);stroke-width:.8;stroke-dasharray:3 3}
-.eagle .flag .pole{stroke:rgba(236,230,216,.35);stroke-width:3;stroke-linecap:round}
-.eagle .flag .finial{fill:rgba(236,230,216,.45)}
-.eagle .flag .cord{fill:none;stroke:rgba(236,230,216,.3);stroke-width:1}
-.eagle .seal rect{fill:#b5402c}
-.eagle .seal text{fill:#14161a;font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif;font-size:22px;font-weight:600}
+/* Hero standard (flag) */
+.standard{overflow:visible}
+.standard .edge{fill:none;stroke:rgba(233,227,211,.35);stroke-width:1}
+.standard .fringe line{stroke:rgba(212,191,138,.45);stroke-width:1}
+.standard .emb{opacity:.85}
+.standard .em{fill:none;stroke:#d4bf8a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+.standard .st{fill:none;stroke:rgba(212,191,138,.55);stroke-width:.9;stroke-linecap:round}
+.standard .lf{fill:rgba(212,191,138,.28);stroke:#d4bf8a;stroke-width:.7}
+.standard .pearl{fill:#d4bf8a}
+.standard .fillo{fill:rgba(20,22,26,.35)}
+.standard .mono{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:58px;fill:#d4bf8a}
+.standard .cy{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:13px;fill:#d4bf8a;opacity:.8}
+.standard .rib{fill:rgba(20,22,26,.55);stroke:#d4bf8a;stroke-width:1}
+.standard .motto{font-family:'JetBrains Mono',monospace;font-size:7.2px;letter-spacing:.14em;fill:#d4bf8a}
+.standard .pole{fill:url(#poleg);opacity:.85}
+.standard .poleband{fill:#e6d3a0;opacity:.8}
+.standard .fin{fill:none;stroke:#e6d3a0;stroke-width:1.6}
+.standard .finl{fill:none;stroke:#e6d3a0;stroke-width:1}
+.standard .cord{fill:none;stroke:rgba(233,227,211,.5);stroke-width:1.4}
+.standard .tassel{fill:#2a2420;stroke:rgba(233,227,211,.5);stroke-width:.8}
+.standard .tasself{stroke:rgba(233,227,211,.45);stroke-width:1}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
 .hero-art{display:flex;justify-content:center}
-.hero-art .eagle{width:100%;max-width:500px;height:auto;opacity:0;transform:translateY(10px) scale(.98);animation:eagle-in 1.6s .2s ease forwards}
-@keyframes eagle-in{to{opacity:1;transform:none}}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;justify-content:flex-start}.hero-art .eagle{max-width:260px}}
-@media (prefers-reduced-motion:reduce){.hero-art .eagle{animation:none;opacity:1;transform:none}}
-
-/* Heraldic crowned eagle (gold engraving) */
-.eagle .engr path,.eagle .engr circle{stroke:#c9b27c;stroke-width:1.05;stroke-linecap:round;stroke-linejoin:round}
-.eagle .engr .ft{fill:#14161a}
-.eagle .engr .o,.eagle .engr .q,.eagle .engr .sc,.eagle .engr .sc2{fill:none}
-.eagle .engr .q{stroke:rgba(201,178,124,.45);stroke-width:.8}
-.eagle .engr .sc,.eagle .engr .sc2{stroke:rgba(201,178,124,.7);stroke-width:.85}
-.eagle .engr .rod{stroke-width:1.2}
-.eagle .engr .g,.eagle .engr .eye{fill:#c9b27c;stroke:none}.hero-art .eagle{max-width:520px}
+.hero-art .standard{width:100%;max-width:500px;height:auto;opacity:0;transform:translateY(10px) scale(.98);animation:standard-in 1.6s .2s ease forwards}
+@keyframes standard-in{to{opacity:1;transform:none}}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;justify-content:flex-start}.hero-art .standard{max-width:260px}}
+@media (prefers-reduced-motion:reduce){.hero-art .standard{animation:none;opacity:1;transform:none}}
+.hero-art .standard{max-width:520px}
