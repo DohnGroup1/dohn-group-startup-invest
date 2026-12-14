@@ -471,7 +471,7 @@ header nav{display:flex;gap:22px}
 /* Hero standard (photo, cinematic) */
 .standard{overflow:visible;filter:grayscale(.12) sepia(.06) brightness(.9) contrast(1.12) drop-shadow(0 46px 56px rgba(0,0,0,.92)) drop-shadow(0 14px 18px rgba(0,0,0,.7)) drop-shadow(18px 0 30px rgba(0,0,0,.55))}
 .standard .sway{transform-box:view-box;transform-origin:44px 300px;animation:sway 12s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-.7deg)}}
+@keyframes sway{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-.45deg)}}
 @media (prefers-reduced-motion:reduce){.standard .sway{animation:none}}
 .hero-art{position:relative;isolation:isolate}
 .hero-art .standard{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 58%,rgba(0,0,0,.35) 82%,transparent 100%)}
@@ -508,10 +508,18 @@ header nav{display:flex;gap:22px}
 .standard .finial .pearl{fill:#f2dfae}
 @media (prefers-reduced-motion:reduce){.standard .tassel,.standard .cordsway{animation:none}}
 
-/* Small Prussian-style order under the flag */
+/* Drawn breast star (white line art) under the flag */
 .hero-art{flex-direction:column;align-items:center}
-.hero-art .order{width:92px;height:auto;margin-top:-34px;margin-left:56px;position:relative;z-index:2;filter:sepia(.18) brightness(.86) contrast(1.06) drop-shadow(0 18px 20px rgba(0,0,0,.9)) drop-shadow(0 4px 5px rgba(0,0,0,.7));opacity:0;animation:standard-in 1.6s .8s ease forwards}
-.hero-art .order .cross{transform-box:fill-box;transform-origin:50% 0;animation:order-sway 10s ease-in-out infinite}
-@keyframes order-sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
-@media (max-width:860px){.hero-art .order{width:60px}}
-@media (prefers-reduced-motion:reduce){.hero-art .order{animation:none;opacity:1}.hero-art .order .cross{animation:none}}
+.hero-art .order{width:118px;height:auto;margin-top:-30px;margin-left:56px;position:relative;z-index:2;opacity:0;animation:standard-in 1.6s .8s ease forwards;filter:drop-shadow(0 10px 14px rgba(0,0,0,.85))}
+.order .r,.order .r2,.order .r3{fill:rgba(240,237,228,.06);stroke:rgba(240,237,228,.85);stroke-width:.9;stroke-linejoin:round}
+.order .r2{stroke:rgba(240,237,228,.6)}
+.order .r3{stroke:rgba(240,237,228,.42)}
+.order .ridge{stroke:rgba(240,237,228,.5);stroke-width:.6}
+.order .ring{fill:rgba(20,22,26,.6);stroke:rgba(240,237,228,.9);stroke-width:1.1}
+.order .ring.thin{fill:none;stroke-width:.7;stroke:rgba(240,237,228,.6)}
+.order .bead{fill:rgba(240,237,228,.85)}
+.order .eg{fill:none;stroke:rgba(240,237,228,.95);stroke-width:.9;stroke-linejoin:round;stroke-linecap:round}
+.order .star{transform-box:fill-box;transform-origin:50% 50%;animation:star-glow 9s ease-in-out infinite}
+@keyframes star-glow{0%,100%{opacity:.82}50%{opacity:1}}
+@media (max-width:860px){.hero-art .order{width:86px}}
+@media (prefers-reduced-motion:reduce){.hero-art .order{animation:none;opacity:1}.order .star{animation:none}}
