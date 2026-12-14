@@ -927,3 +927,8 @@ header nav a[aria-current="page"]{color:var(--ink);background:rgba(255,255,255,.
 .file-btn{flex:none;padding:9px 16px;border-radius:999px;background:rgba(var(--accent-rgb),.14);border:1px solid rgba(var(--accent-rgb),.35);color:var(--ink);font-size:.86rem}
 .file-name{font-size:.86rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .file-name.has{color:var(--ink)}
+
+/* cards: titles aligned at the same height regardless of text length */
+.principle,.steps li{justify-content:flex-start}
+.principle::before,.steps .n{margin-bottom:0;padding-bottom:36px}
+@media (max-width:860px){.principle::before,.steps .n{padding-bottom:18px}}
