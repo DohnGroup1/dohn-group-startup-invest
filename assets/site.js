@@ -88,7 +88,7 @@
     }).then(function (res) {
       if (res.ok) {
         form.reset();
-        say(window.DG_T ? DG_T('msg.ok') : 'Thank you. Your message has arrived, and I will get back to you personally.', 'ok');
+        say(window.DG_T ? DG_T('msg.ok') : 'Thank you. Your message has arrived and will receive a personal reply.', 'ok');
       } else {
         say((window.DG_LANG && window.DG_LANG !== 'en') ? DG_T('msg.err') : (res.j.error || 'Something went wrong. Please email alex@dohngroup.com.'), 'err');
       }

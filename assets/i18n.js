@@ -10,7 +10,7 @@
       'pr1.h': 'Kurzfristiges Kapital', 'pr1.p': 'Frühe Finanzierung ist oft an Erwartungen zu Kontrolle, Tempo oder Exit-Zeitpunkt geknüpft.',
       'pr2.h': 'Begrenzter Marktzugang', 'pr2.p': 'Der Eintritt in neue Märkte hängt von vertrauensvollen Beziehungen ab.',
       'pr3.h': 'Grenzüberschreitende Komplexität', 'pr3.p': 'Neue Regulierung, neue Partner und wenige verlässliche Ansprechpartner.',
-      'pr.note': 'Unsere Rolle: an der Seite der Gründer, langfristig.',
+      'pr.note': 'Kapital, das langfristig an der Seite der Gründer bleibt.',
       'plan.label': 'So funktioniert es', 'plan.title': 'Ein klarer Prozess <em>in drei Schritten.</em>',
       'st1.h': 'Deck teilen', 'st1.p': 'Senden Sie einen Link und eine kurze Übersicht zu Team, Runde und Märkten.',
       'st2.h': 'Gespräch', 'st2.p': 'Ein direkter Austausch zu Team, Markt und Runde, von Gründer zu Gründer.',
@@ -30,7 +30,7 @@
       'q2': 'Welche Sektoren und Regionen?', 'a2': 'KI, Energie, Fintech, Medien, Entertainment, Food sowie Konsum & Wellness, mit Fokus auf Unternehmen, die über Europa und Asien hinweg wachsen.',
       'q3': 'Übernehmen Sie Board-Sitze oder Kontrolle?', 'a3': 'Nein. Wir halten Minderheitsbeteiligungen und unterstützen die Gründer, ohne Kontrolle zu übernehmen.',
       'q4': 'Woher kommt das Kapital?', 'a4': 'Ausschließlich aus eigenen Mitteln. Dohn Group ist eine private Holding, kein Fonds: keine Gebühren, keine externen Investoren.',
-      'q5': 'Wie kann ich pitchen?', 'a5': 'Über das Kontaktformular, das Deck als Link. Jede Nachricht wird persönlich beantwortet.',
+      'q5': 'Wie kann ich mein Unternehmen vorstellen?', 'a5': 'Über das Kontaktformular unten, mit dem Deck als Link.',
       'q6': 'Können sich auch Partner und Investoren melden?', 'a6': 'Ja. Bitte wählen Sie im Kontaktformular „Partnerschaft“.',
       'hero.cta1': 'Unternehmen vorstellen', 'hero.cta2': 'Zusammenarbeiten',
       'hero.c1': 'Pre-Seed bis Series A', 'hero.c2': 'Nur eigenes Kapital', 'hero.c3': 'Europa × Asien',
@@ -67,7 +67,7 @@
       'date': 'Dez. 2026', 'read': 'Lesen (EN)',
       'contact.label': 'Kontakt',
       'contact.title': 'Bauen Sie etwas, <span class="serif">das Rückhalt verdient?</span>',
-      'contact.intro': 'Pitches, Partnerschaften, Vorträge, Presse- oder Artikelanfragen: Erzählen Sie uns, worum es geht. Jede Nachricht wird persönlich beantwortet.',
+      'contact.intro': 'Pitches, Partnerschaften oder andere Anliegen: Teilen Sie ein paar Details zu Ihrem Vorhaben. Jede Nachricht wird persönlich beantwortet.',
       'f.name': 'Name *', 'f.email': 'E-Mail *', 'f.company': 'Unternehmen', 'f.deck': 'Deck oder Link',
       'f.deckph': 'DocSend, Google Drive, Dropbox…', 'f.topic': 'Thema *',
       'f.o5': 'Vorträge & Events',
@@ -115,12 +115,12 @@
       'sp.f.org': 'Organisation / Publikation',
       'sp.f.link': 'Link zu Event oder Publikation',
       'sp.f.msgph': 'Format, Datum, Ort, Publikum, Thema',
-      'sp.f.send': 'Anfrage senden →',
+      'sp.f.send': 'Gespräch beginnen →',
       'f.o1': 'Pitch / Investment', 'f.o2': 'Partnerschaft', 'f.o3': 'Presse & Interviews', 'f.o4': 'Sonstiges',
       'f.stage': 'Phase (für Pitches)', 'f.select': 'Auswählen', 'f.message': 'Nachricht *',
       'f.hint': 'Für Pitches bitte das Deck als Link teilen (DocSend, Drive, Dropbox). Keine Datei-Uploads.',
       'f.consent': 'Ich bin einverstanden, dass Dohn Group meine Angaben speichert, um diese Anfrage zu beantworten. Sie werden nicht an Dritte weitergegeben.',
-      'f.send': 'Anfrage senden →', 'f.or': 'Oder per E-Mail an',
+      'f.send': 'Gespräch beginnen →', 'f.or': 'Oder per E-Mail an',
       'quote': '„Großartige Unternehmen werden von Gründern gebaut. Der richtige Partner zum richtigen Zeitpunkt hilft ihnen nur, weiter und schneller zu kommen.“',
       'founder.role': 'Gründer, Dohn Group · Business Angel',
       'founder.bio': 'Baut und unterstützt Unternehmen in der Frühphase. Mitgründer von K2MATCH und HERS Monaco, in einigen Boards tätig und arbeitet still mit Gründern und Investoren in Europa und Asien.',
@@ -130,7 +130,7 @@
       'net.cap': 'Brücken zwischen Europa und Asien.',
       'footer.note': 'Private Holding. Kein Angebot zur Kapitalanlage.',
       'msg.sending': 'Wird gesendet…',
-      'msg.ok': 'Vielen Dank. Ihre Nachricht ist angekommen, ich melde mich persönlich.',
+      'msg.ok': 'Vielen Dank. Ihre Nachricht ist angekommen und wird persönlich beantwortet.',
       'msg.err': 'Etwas ist schiefgelaufen. Bitte schreiben Sie an alex@dohngroup.com.'
     },
     ko: {
@@ -142,7 +142,7 @@
       'pr1.h': '단기 지향 자본', 'pr1.p': '초기 투자에는 종종 경영권, 속도, 엑싯 시점에 대한 기대가 따릅니다.',
       'pr2.h': '제한된 시장 접근', 'pr2.p': '새로운 시장 진출은 신뢰할 수 있는 관계에 달려 있습니다.',
       'pr3.h': '국경 간 복잡성', 'pr3.p': '새로운 규제, 새로운 파트너, 그리고 믿을 만한 창구의 부족.',
-      'pr.note': '저희의 역할: 창업자 곁에서, 장기적으로.',
+      'pr.note': '장기적으로 창업자 곁에 머무는 자본.',
       'plan.label': '진행 방식', 'plan.title': '명확한 절차, <em>세 단계.</em>',
       'st1.h': '피치덱 공유', 'st1.p': '링크와 함께 팀, 라운드, 시장에 대한 간단한 개요를 보내주세요.',
       'st2.h': '대화', 'st2.p': '팀, 시장, 라운드에 대해 창업자 대 창업자로 직접 나누는 대화.',
@@ -162,7 +162,7 @@
       'q2': '어떤 분야와 지역인가요?', 'a2': 'AI, 에너지, 핀테크, 미디어, 엔터테인먼트, 푸드, 소비재·웰니스. 유럽과 아시아를 잇는 회사에 집중합니다.',
       'q3': '이사회 자리나 경영권을 요구하나요?', 'a3': '아니요. 소수 지분을 보유하며 경영권 없이 창업자를 지원합니다.',
       'q4': '자본은 어디에서 오나요?', 'a4': '오직 자기자본입니다. Dohn Group은 펀드가 아닌 프라이빗 홀딩으로, 수수료도 외부 투자자도 없습니다.',
-      'q5': '어떻게 피칭하나요?', 'a5': '문의 양식을 통해 피치덱을 링크로 공유해 주세요. 모든 메시지에 직접 답변드립니다.',
+      'q5': '회사를 어떻게 소개할 수 있나요?', 'a5': '아래 문의 양식을 통해 피치덱을 링크로 보내주세요.',
       'q6': '파트너나 투자자도 연락할 수 있나요?', 'a6': '네. 문의 양식에서 ‘파트너십’을 선택해 주세요.',
       'hero.cta1': '회사 소개하기', 'hero.cta2': '협업 문의',
       'hero.c1': '프리시드~시리즈 A', 'hero.c2': '자기자본 투자', 'hero.c3': '유럽 × 아시아',
@@ -199,7 +199,7 @@
       'date': '2026년 12월', 'read': '읽기 (영문)',
       'contact.label': '문의',
       'contact.title': '<span class="serif">투자할 가치가 있는</span> 무언가를 만들고 계신가요?',
-      'contact.intro': '피칭, 파트너십, 강연, 언론 또는 기고 요청 등 어떤 내용이든 알려주세요. 모든 메시지에 직접 답변드립니다.',
+      'contact.intro': '피칭, 파트너십 또는 기타 문의: 생각하고 계신 내용을 간단히 알려주세요. 모든 메시지에 직접 답변드립니다.',
       'f.name': '이름 *', 'f.email': '이메일 *', 'f.company': '회사', 'f.deck': '피치덱 또는 링크',
       'f.deckph': 'DocSend, Google Drive, Dropbox…', 'f.topic': '주제 *',
       'f.o5': '강연 & 행사',
@@ -247,12 +247,12 @@
       'sp.f.org': '기관 / 매체',
       'sp.f.link': '행사 또는 매체 링크',
       'sp.f.msgph': '형식, 일정, 장소, 청중, 주제',
-      'sp.f.send': '요청 보내기 →',
+      'sp.f.send': '대화 시작하기 →',
       'f.o1': '피칭 / 투자', 'f.o2': '파트너십', 'f.o3': '언론 & 인터뷰', 'f.o4': '기타',
       'f.stage': '단계 (피칭 시)', 'f.select': '선택', 'f.message': '메시지 *',
       'f.hint': '피칭의 경우 피치덱을 링크로 공유해 주세요(DocSend, Drive, Dropbox). 파일 업로드는 받지 않습니다.',
       'f.consent': '본 문의에 답변하기 위해 Dohn Group이 제 정보를 저장하는 데 동의합니다. 정보는 제3자와 공유되지 않습니다.',
-      'f.send': '문의 보내기 →', 'f.or': '또는 이메일:',
+      'f.send': '대화 시작하기 →', 'f.or': '또는 이메일:',
       'quote': '“위대한 기업은 창업자가 만듭니다. 적절한 시기의 올바른 파트너는 그들이 더 멀리, 더 빨리 나아가도록 도울 뿐입니다.”',
       'founder.role': 'Dohn Group 창업자 · 엔젤 투자자',
       'founder.bio': '초기 단계 기업을 만들고 지원합니다. K2MATCH와 HERS Monaco의 공동 창업자이며, 몇몇 이사회에서 활동하고, 유럽과 아시아의 창업자 및 투자자와 조용히 함께 일합니다.',
@@ -262,7 +262,7 @@
       'net.cap': '유럽과 아시아를 잇는 가교.',
       'footer.note': '개인 투자 지주회사입니다. 투자 권유가 아닙니다.',
       'msg.sending': '전송 중…',
-      'msg.ok': '감사합니다. 메시지가 전달되었으며 직접 연락드리겠습니다.',
+      'msg.ok': '감사합니다. 메시지가 전달되었으며 직접 답변드리겠습니다.',
       'msg.err': '문제가 발생했습니다. alex@dohngroup.com으로 이메일 주세요.'
     }
   };
@@ -272,7 +272,7 @@
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) { var k = el.getAttribute('data-i18n-html'); if (!(k in EN)) EN[k] = el.innerHTML; });
     document.querySelectorAll('[data-i18n-ph]').forEach(function (el) { var k = el.getAttribute('data-i18n-ph'); if (!(k in EN)) EN[k] = el.getAttribute('placeholder'); });
     EN['msg.sending'] = 'Sending…';
-    EN['msg.ok'] = 'Thank you. Your message has arrived, and I will get back to you personally.';
+    EN['msg.ok'] = 'Thank you. Your message has arrived and will receive a personal reply.';
     EN['msg.err'] = 'Something went wrong. Please email alex@dohngroup.com.';
   }
   function t(k, lang) { var d = T[lang]; return (d && d[k] != null) ? d[k] : EN[k]; }
