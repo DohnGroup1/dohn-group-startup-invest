@@ -581,3 +581,19 @@ blockquote cite::before{content:"";display:inline-block;width:22px;height:1px;ba
 .motto.typo a.motto-script:hover{color:var(--ink)}
 .motto-note{max-width:58ch;margin:34px auto 0;font-family:'Inter','Noto Sans KR',sans-serif;font-size:.84rem;line-height:1.75;color:var(--muted);text-align:center;scroll-margin-top:120px}
 html:lang(ko) .motto-note{word-break:keep-all}
+
+/* Founder network constellation */
+.founder-card{grid-template-columns:168px 1fr auto}
+.net{border-left:1px solid var(--line);padding-left:36px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.netmap{width:300px;height:auto;overflow:visible}
+.netmap .arc{fill:none;stroke:rgba(143,174,155,.38);stroke-width:.85}
+.netmap .flow{fill:none;stroke:rgba(200,220,204,.85);stroke-width:1.1;stroke-linecap:round;stroke-dasharray:6 400;stroke-dashoffset:406;animation:netflow 7.7s linear infinite}
+@keyframes netflow{to{stroke-dashoffset:0}}
+.netmap .dot{fill:var(--accent)}
+.netmap .halo{fill:none;stroke:rgba(143,174,155,.35);stroke-width:.8;transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-out infinite}
+.netmap .nd:nth-child(odd) .halo{animation-delay:1.6s}
+.netmap text{font-family:'JetBrains Mono','Noto Sans KR',monospace;font-size:8.5px;letter-spacing:.06em;fill:var(--muted)}
+.net-cap{margin:10px 0 0;font-family:'JetBrains Mono','Noto Sans KR',monospace;font-size:.68rem;letter-spacing:.04em;color:var(--muted);max-width:300px}
+@media (max-width:960px){.founder-card{grid-template-columns:168px 1fr}.net{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:28px 0 0;align-items:center;text-align:center}}
+@media (max-width:760px){.founder-card{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.netmap .flow,.netmap .halo{animation:none}.netmap .flow{display:none}}
