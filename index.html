@@ -223,7 +223,7 @@
             <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" required maxlength="120" autocomplete="name" /></div>
             <div class="field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
             <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" maxlength="160" autocomplete="organization" /></div>
-            <div class="field"><label for="f-website">Website or deck link</label><input id="f-website" name="website" maxlength="300" placeholder="https://" /></div>
+            <div class="field"><label for="f-website">Deck link</label><input id="f-website" name="website" type="url" maxlength="300" placeholder="DocSend, Google Drive, Dropbox…" /></div>
             <div class="field"><label for="f-type">Topic *</label>
               <select id="f-type" name="type" required>
                 <option value="pitch">Pitch / investment</option>
@@ -241,6 +241,7 @@
                 <option>Later / other</option>
               </select>
             </div>
+            <p class="field full form-hint">Please share your deck as a link (DocSend, Google Drive, Dropbox, WeTransfer or Pitch). No file uploads, so nothing lands here unchecked.</p>
             <div class="field full"><label for="f-message">Message *</label><textarea id="f-message" name="message" required minlength="20" maxlength="4000"></textarea></div>
             <div class="hp" aria-hidden="true"><label for="f-fax">Leave empty</label><input id="f-fax" name="fax" tabindex="-1" autocomplete="off" /></div>
             <label class="consent"><input type="checkbox" name="consent" required /> <span>I agree that Dohn Group may store my details to answer this inquiry. They are not shared with third parties.</span></label>

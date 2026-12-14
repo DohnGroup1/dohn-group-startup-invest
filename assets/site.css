@@ -463,3 +463,4 @@ header nav{display:flex;gap:22px}
   .carousel-track [aria-hidden="true"]{display:none}
   .reveal{opacity:1;transform:none;transition:none}
 }
+.form-hint{margin:-4px 0 0;font-size:.8rem;color:var(--muted);line-height:1.5}
